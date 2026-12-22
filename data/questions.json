@@ -1992,6 +1992,18 @@
     "correct": 1
   },
   {
+    "id": "phy-p-q074",
+    "lectureId": "phy-p",
+    "text": "Experiment 3: When gauging the capacity in litres, the flow rate (Q) is obtained from:",
+    "options": [
+      "Q = Volume × Time",
+      "Q = Volume / Time",
+      "Q = Time / Volume",
+      "Q = Volume + Time"
+    ],
+    "correct": 1
+  },
+  {
     "id": "phy-p-q067",
     "lectureId": "phy-p",
     "text": "Experiment 4: What is the aim of this experiment?",
