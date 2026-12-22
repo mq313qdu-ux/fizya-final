@@ -1,0 +1,10 @@
+{
+  "id": "fizya-final",
+  "name": "فاينل الفيزياء",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "fizya-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}

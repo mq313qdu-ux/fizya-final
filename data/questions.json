@@ -1,0 +1,2078 @@
+[
+  {
+    "id": "phy-t-4-q001",
+    "lectureId": "phy-t-4",
+    "text": "What is the main function of Amplification in an ultrasound imaging system after an echo is received?",
+    "options": [
+      "To convert the scanning beam into a digital matrix format",
+      "To increase the size of the electrical pulses coming from the transducer",
+      "To control the sequence of electrical pulses applied to piezoelectric elements",
+      "To format the image for display on the workstation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q002",
+    "lectureId": "phy-t-4",
+    "text": "In an ultrasound imaging system, what determines the amount of amplification applied to the returning echo pulses?",
+    "options": [
+      "The scan converter matrix",
+      "The gain setting",
+      "The Curie temperature of the crystal",
+      "The display monitor brightness"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q003",
+    "lectureId": "phy-t-4",
+    "text": "Which control allows the user to adjust the gain in relationship to the depth of echo sites within the body?",
+    "options": [
+      "Scan Converter",
+      "Image Processor",
+      "Time Gain Compensation (TGC)",
+      "Digital Storage Device"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q004",
+    "lectureId": "phy-t-4",
+    "text": "What is the primary role of the Scan Generator in an ultrasound system?",
+    "options": [
+      "To adjust the contrast and brightness of the final digital image",
+      "To convert raw echo signals directly into a digital matrix",
+      "To control the sequence in which electrical pulses are applied to the piezoelectric elements",
+      "To store images for later viewing on the workstation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q005",
+    "lectureId": "phy-t-4",
+    "text": "What is the main function of the Scan Converter?",
+    "options": [
+      "It increases the voltage of returning echo signals",
+      "It converts the format of the scanning ultrasound beam into a digital image matrix format",
+      "It stores images permanently for physician review",
+      "It determines the required transducer frequency"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q006",
+    "lectureId": "phy-t-4",
+    "text": "What is the role of the Image Processor in an ultrasound imaging system?",
+    "options": [
+      "To increase the size of the electrical pulses from the transducer",
+      "To give the digital image specific contrast characteristics and reformat it if necessary",
+      "To control the sequence of pulses applied to the piezoelectric elements",
+      "To produce approximately 1,000 electrical pulses per second"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q007",
+    "lectureId": "phy-t-4",
+    "text": "Which component of the ultrasound imaging system is used to store images for later viewing?",
+    "options": [
+      "Scan Generator",
+      "Amplifier",
+      "Digital Storage Device",
+      "Image Processor"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q008",
+    "lectureId": "phy-t-4",
+    "text": "What is the primary determinant for selecting the necessary transducer frequency in ultrasonic gauging applications?",
+    "options": [
+      "Equipment display resolution",
+      "Required thickness range",
+      "Image contrast settings",
+      "Operator preference"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q009",
+    "lectureId": "phy-t-4",
+    "text": "Which type of transducer is generally required for measuring thin materials in ultrasonic gauging?",
+    "options": [
+      "Low frequency transducers",
+      "High frequency transducers",
+      "Large diameter immersion transducers only",
+      "Transducers heated above the Curie temperature"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q010",
+    "lectureId": "phy-t-4",
+    "text": "Which type of transducer is used for thick or attenuating materials in ultrasonic gauging?",
+    "options": [
+      "High frequency transducers",
+      "Delay line transducers only",
+      "Lower frequency transducers",
+      "Smaller diameter contact transducers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q011",
+    "lectureId": "phy-t-4",
+    "text": "Which transducer is used for very thin materials that may fall outside the range of standard contact transducers?",
+    "options": [
+      "Low frequency contact transducer",
+      "Large diameter contact transducer",
+      "Delay Line Transducer",
+      "Standard contact transducer"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q012",
+    "lectureId": "phy-t-4",
+    "text": "For normal measurements in ultrasonic gauging, which transducer is preferred?",
+    "options": [
+      "Contact Transducer",
+      "Delay Line Transducer",
+      "Immersion Transducer",
+      "Low frequency immersion transducer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-4-q013",
+    "lectureId": "phy-t-4",
+    "text": "What type of transducer is required when dealing with increased surface curvature where coupling efficiency decreases?",
+    "options": [
+      "Immersion Transducer",
+      "Contact Transducer with a larger diameter",
+      "Smaller diameter contact transducer",
+      "Delay Line Transducer"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q014",
+    "lectureId": "phy-t-4",
+    "text": "What type of system is required in cases of severe curvature or limited access to the test piece?",
+    "options": [
+      "A larger diameter contact transducer",
+      "A system with a Delay Line or an Immersion Transducer",
+      "A standard contact transducer only",
+      "A transducer heated above 350 °C"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q015",
+    "lectureId": "phy-t-4",
+    "text": "What does the abbreviation PZT stand for in common ultrasound transducers?",
+    "options": [
+      "Piezo Zone Transducer",
+      "Lead Zirconate Titanate",
+      "Polarized Zinc Titanium",
+      "Pulse Zero Time"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q016",
+    "lectureId": "phy-t-4",
+    "text": "What is the approximate Curie temperature of PZT transducers?",
+    "options": [
+      "150 °C",
+      "250 °C",
+      "350 °C",
+      "550 °C"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q017",
+    "lectureId": "phy-t-4",
+    "text": "What happens to common PZT transducers if they are heated above their Curie temperature?",
+    "options": [
+      "They become waterproof permanently",
+      "They produce higher frequencies",
+      "They lose their piezoelectric properties",
+      "They increase the gain setting"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q018",
+    "lectureId": "phy-t-4",
+    "text": "Which instruction is correct regarding the handling of ultrasound transducer probes?",
+    "options": [
+      "They should be autoclaved after every examination",
+      "They must not be heat-sterilized or immersed in water unless specifically waterproofed",
+      "They should be stored immersed in water at all times",
+      "They must be heated above the Curie temperature before use"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-4-q019",
+    "lectureId": "phy-t-4",
+    "text": "With proper calibration, ultrasonic thickness measurements can typically be performed with an accuracy up to:",
+    "options": [
+      "0.1 inch or 1 mm",
+      "0.01 inch or 0.1 mm",
+      "0.001 inch or 0.01 mm",
+      "1 inch or 10 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q020",
+    "lectureId": "phy-t-4",
+    "text": "Which of the following is a main factor that negatively affects the accuracy of ultrasonic measurement?",
+    "options": [
+      "Smooth and parallel surfaces",
+      "Proper calibration of the gauge",
+      "Poor coupling between the transducer and the piece",
+      "Uniform sound velocity within the material"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-4-q021",
+    "lectureId": "phy-t-4",
+    "text": "Which surface conditions negatively affect the accuracy of ultrasonic measurement?",
+    "options": [
+      "Smooth and parallel surfaces",
+      "Proper coupling with the transducer",
+      "Surface roughness, non-parallelism and curvature",
+      "Waterproof coating of the probe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q001",
+    "lectureId": "phy-t-5",
+    "text": "Ultrasound is diagnostically useful in medicine based on which two core patterns of sound energy emission?",
+    "options": [
+      "Continuous energy and pulsed energy",
+      "Thermal energy and mechanical energy",
+      "Electrical energy and magnetic energy",
+      "Reflected energy and refracted energy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-5-q002",
+    "lectureId": "phy-t-5",
+    "text": "Which pattern of ultrasound energy uses a steady sound source where sound cycles repeat indefinitely?",
+    "options": [
+      "Pulsed Wave (PW)",
+      "Continuous Wave (CW)",
+      "Pulse-Echo Mode",
+      "Rarefaction Wave"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q003",
+    "lectureId": "phy-t-5",
+    "text": "What is a primary clinical application of Continuous Wave (CW) ultrasound mentioned in the lecture?",
+    "options": [
+      "Creating two-dimensional B-mode tissue images",
+      "Measuring pulse duration inside soft tissue",
+      "Fetal heartbeat detectors and evaluating blood flow",
+      "Reducing electrical voltage in the pulse generator"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q004",
+    "lectureId": "phy-t-5",
+    "text": "Why does Pulsed Wave (PW) ultrasound include a relatively long pause after each brief blip of sound?",
+    "options": [
+      "To allow the transducer crystal to cool down permanently",
+      "To give an echo time to bounce off the target and return to the transducer",
+      "To convert longitudinal waves into transverse waves",
+      "To increase the speed of sound in soft tissue"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q005",
+    "lectureId": "phy-t-5",
+    "text": "Which type of ultrasound energy is used in sonography?",
+    "options": [
+      "Continuous Wave (CW)",
+      "Pulsed Wave (PW)",
+      "Transverse wave energy",
+      "Electromagnetic wave energy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q006",
+    "lectureId": "phy-t-5",
+    "text": "How are ultrasound waves characterized when they cause particles to oscillate back and forth, producing compressions and rarefactions?",
+    "options": [
+      "Transverse waves",
+      "Electromagnetic waves",
+      "Longitudinal waves",
+      "Standing waves"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q007",
+    "lectureId": "phy-t-5",
+    "text": "In conventional ultrasound imaging, approximately how many electrical pulses per second does the pulse generator produce?",
+    "options": [
+      "10 pulses per second",
+      "100 pulses per second",
+      "1,000 pulses per second",
+      "1,000,000 pulses per second"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q008",
+    "lectureId": "phy-t-5",
+    "text": "A typical ultrasound pulse contains a spectrum of frequencies known as:",
+    "options": [
+      "Pulse rate",
+      "Bandwidth",
+      "Pulse duration",
+      "Amplitude"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q009",
+    "lectureId": "phy-t-5",
+    "text": "The bandwidth of a typical ultrasound pulse is dominated by a:",
+    "options": [
+      "Curie frequency",
+      "Pulse rate",
+      "Center frequency",
+      "Resonant wavelength"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q010",
+    "lectureId": "phy-t-5",
+    "text": "What happens when a few hundred volts DC are suddenly applied to a piezoelectric transducer disk in contact with a medium?",
+    "options": [
+      "It stops vibrating and absorbs all echoes",
+      "It instantly expands, compressing the adjacent layer of material",
+      "It moves permanently through the tissue with the wave",
+      "It emits only continuous alternating current (AC)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q011",
+    "lectureId": "phy-t-5",
+    "text": "Due to which property of the material does the compressed layer expand and compress the adjacent layer?",
+    "options": [
+      "Temperature",
+      "Elasticity",
+      "Color",
+      "Electrical resistance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q012",
+    "lectureId": "phy-t-5",
+    "text": "As a compression wave travels with a velocity (υ) through the material, it is followed by a corresponding wave of:",
+    "options": [
+      "Reflection",
+      "Amplification",
+      "Decompression or rarefaction",
+      "Refraction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q013",
+    "lectureId": "phy-t-5",
+    "text": "Most modern ultrasound systems are designed based on which technique?",
+    "options": [
+      "Continuous wave technique",
+      "Transverse wave technique",
+      "Pulse-echo technique",
+      "Electromagnetic technique"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q014",
+    "lectureId": "phy-t-5",
+    "text": "When ultrasound pulses encounter tissue interfaces, which phenomena produce pulse echoes?",
+    "options": [
+      "Absorption and heat generation",
+      "Reflection and scattering",
+      "Amplification and gain",
+      "Compression and Curie effect"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q015",
+    "lectureId": "phy-t-5",
+    "text": "In CW ultrasound mode, what happens when alternating current (AC) voltage is applied to the crystal face instead of DC?",
+    "options": [
+      "The crystal face pulses forwards and backwards like a piston",
+      "The pulse generator pauses for several milliseconds between cycles",
+      "Only rarefactions occur without any compressions",
+      "Reflection and scattering stop at tissue interfaces"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-5-q016",
+    "lectureId": "phy-t-5",
+    "text": "According to the lecture table, how does Pulse Rate differ from Frequency?",
+    "options": [
+      "Both are measured in megahertz (MHz) and represent the same value",
+      "Pulse Rate is the number of electrical pulses per second, which is completely different from Frequency",
+      "Frequency is always around 1,000 per second, whereas Pulse Rate is in MHz",
+      "Pulse Rate determines wavelength, while Frequency has no effect on penetration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q017",
+    "lectureId": "phy-t-5",
+    "text": "How is Pulse Duration defined in the lecture table?",
+    "options": [
+      "The time interval from the beginning to the end of a single ultrasound pulse",
+      "The number of pulses produced per second",
+      "The distance between two compressions",
+      "The rate of vibration within a single pulse"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-5-q018",
+    "lectureId": "phy-t-5",
+    "text": "According to the lecture table, how is Frequency defined?",
+    "options": [
+      "The number of electrical pulses produced per second",
+      "The rate of tissue or transducer vibration within a single pulse",
+      "The time interval from the beginning to the end of a single pulse",
+      "The distance traveled until the next compression is produced"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q019",
+    "lectureId": "phy-t-5",
+    "text": "Why must Pulse Duration be short in diagnostic ultrasound?",
+    "options": [
+      "To achieve high axial resolution",
+      "To increase the number of pulses per second above 10 MHz",
+      "To prevent acoustic reflection at tissue interfaces",
+      "To make the transducer move permanently with the wave"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-5-q020",
+    "lectureId": "phy-t-5",
+    "text": "Which term is defined as the distance traveled by the wave until the next compression is produced?",
+    "options": [
+      "Pulse Duration",
+      "Pulse Rate",
+      "Wavelength (λ)",
+      "Frequency (f)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-5-q021",
+    "lectureId": "phy-t-5",
+    "text": "Which relationship correctly expresses the speed of sound (υ) in terms of frequency (f) and wavelength (λ)?",
+    "options": [
+      "υ = f / λ",
+      "υ = f × λ",
+      "υ = λ / f",
+      "υ = f + λ"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-5-q022",
+    "lectureId": "phy-t-5",
+    "text": "How is the ultrasound pulse scientifically defined?",
+    "options": [
+      "The relatively small volume of vibrating material that contains the energy at any given instant",
+      "The total number of electrical pulses produced per second",
+      "The distance traveled until the next compression",
+      "A continuous stream of vibrations without pauses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-5-q023",
+    "lectureId": "phy-t-5",
+    "text": "What occurs during the compression and rarefaction phases of a longitudinal ultrasound pulse?",
+    "options": [
+      "Compression decreases pressure; rarefaction increases pressure",
+      "Compression increases pressure; rarefaction reduces pressure",
+      "Both compression and rarefaction permanently displace tissue particles",
+      "Both compression and rarefaction occur only in a vacuum"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q001",
+    "lectureId": "phy-t-6",
+    "text": "How is frequency defined in ultrasound physics?",
+    "options": [
+      "The height above the baseline",
+      "The number of wavelengths passing per unit time",
+      "The speed of sound through a medium",
+      "The distance between two rarefactions"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q002",
+    "lectureId": "phy-t-6",
+    "text": "Frequency is the number of wavelengths passing per unit time and is measured in:",
+    "options": [
+      "Decibel (dB)",
+      "Hertz (Hz)",
+      "Watt (W)",
+      "Meter per second (m/s)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q003",
+    "lectureId": "phy-t-6",
+    "text": "What is the frequency range used in diagnostic ultrasound?",
+    "options": [
+      "0.2 - 2 MHz",
+      "2 - 20 MHz",
+      "20 - 200 MHz",
+      "200 - 2000 MHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q004",
+    "lectureId": "phy-t-6",
+    "text": "What is the effect of using a higher frequency in ultrasound imaging?",
+    "options": [
+      "Better resolution and lower penetration",
+      "Lower resolution and higher penetration",
+      "Better resolution and higher penetration",
+      "No effect on resolution or penetration"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-6-q005",
+    "lectureId": "phy-t-6",
+    "text": "Why does a higher ultrasound frequency result in lower penetration into tissues?",
+    "options": [
+      "Because of decreased velocity in soft tissue",
+      "Because of increased absorption",
+      "Because of a longer wavelength",
+      "Because of a lower amplitude"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q006",
+    "lectureId": "phy-t-6",
+    "text": "What happens when a single electrical pulse is applied to the piezoelectric crystal?",
+    "options": [
+      "It produces a continuous wave indefinitely",
+      "It vibrates or rings for a short period, generating an ultrasound pulse",
+      "It permanently changes its resonant frequency",
+      "It loses its piezoelectric properties"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q007",
+    "lectureId": "phy-t-6",
+    "text": "Velocity is the speed at which sound waves propagate through a medium, and it depends on the medium's:",
+    "options": [
+      "Frequency and amplitude",
+      "Density and compressibility",
+      "Gain setting and pulse rate",
+      "Color and temperature"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q008",
+    "lectureId": "phy-t-6",
+    "text": "Which equation correctly expresses the relationship of velocity (υ) to the medium's properties?",
+    "options": [
+      "υ = Stiffness × Density",
+      "υ = √(Stiffness / Density)",
+      "υ = Density / Stiffness",
+      "υ = Stiffness + Density"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q009",
+    "lectureId": "phy-t-6",
+    "text": "What is the average velocity of sound in human soft tissues?",
+    "options": [
+      "330 m/s",
+      "1450 m/s",
+      "1540 m/s",
+      "4100 m/s"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q010",
+    "lectureId": "phy-t-6",
+    "text": "What is the approximate velocity of sound in air?",
+    "options": [
+      "330 m/s",
+      "1480 m/s",
+      "1540 m/s",
+      "4100 m/s"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-6-q011",
+    "lectureId": "phy-t-6",
+    "text": "According to Table 2.1, which material has the highest velocity of sound (4100 m/s)?",
+    "options": [
+      "Fat",
+      "Water",
+      "Bone",
+      "Soft tissue"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q012",
+    "lectureId": "phy-t-6",
+    "text": "Most ultrasound systems use an assumed velocity of 1540 m/sec to calculate the:",
+    "options": [
+      "Depth of structures in the image",
+      "Frequency of the transducer",
+      "Amplitude of the pulse",
+      "Attenuation coefficient"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-6-q013",
+    "lectureId": "phy-t-6",
+    "text": "In which materials will the displayed depths not be completely accurate?",
+    "options": [
+      "Soft tissue only",
+      "Fat and fluid",
+      "Any tissue with a velocity of 1540 m/s",
+      "No material at all"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q014",
+    "lectureId": "phy-t-6",
+    "text": "Wavelength is determined by the characteristics of:",
+    "options": [
+      "The transducer only",
+      "The material only",
+      "Both the transducer (frequency) and the material (velocity)",
+      "Neither the transducer nor the material"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q015",
+    "lectureId": "phy-t-6",
+    "text": "Wavelength is the ratio of velocity to frequency, or the product of velocity and the:",
+    "options": [
+      "Amplitude",
+      "Intensity",
+      "Period",
+      "Pulse rate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q016",
+    "lectureId": "phy-t-6",
+    "text": "If velocity is constant, a higher frequency corresponds to a:",
+    "options": [
+      "Longer wavelength",
+      "Constant wavelength",
+      "Shorter wavelength",
+      "Zero wavelength"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q017",
+    "lectureId": "phy-t-6",
+    "text": "Image resolution in the depth direction is ___ to the wavelength.",
+    "options": [
+      "Directly proportional",
+      "Not related",
+      "Inversely proportional",
+      "Equal"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q018",
+    "lectureId": "phy-t-6",
+    "text": "Why are short wavelengths produced by higher frequencies required in diagnostic ultrasound?",
+    "options": [
+      "To increase penetration into deep tissues",
+      "To produce short pulses necessary for good anatomical detail",
+      "To reduce the speed of sound in soft tissue",
+      "To increase attenuation in fluid-filled structures"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q019",
+    "lectureId": "phy-t-6",
+    "text": "How is amplitude defined in ultrasound physics?",
+    "options": [
+      "The number of wavelengths passing per unit time",
+      "The time from the beginning to the end of a pulse",
+      "The height above the baseline that represents maximal compression",
+      "The speed at which sound propagates"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q020",
+    "lectureId": "phy-t-6",
+    "text": "Amplitude of the ultrasound pulse is related to its:",
+    "options": [
+      "Velocity in soft tissue",
+      "Wavelength only",
+      "Energy content or loudness",
+      "Pulse rate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q021",
+    "lectureId": "phy-t-6",
+    "text": "How can the operator control the amplitude of the pulse leaving the transducer?",
+    "options": [
+      "By changing the tissue type",
+      "Through the intensity control on the system",
+      "By increasing the Curie temperature",
+      "Through the digital storage device"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-6-q022",
+    "lectureId": "phy-t-6",
+    "text": "In what unit are changes in ultrasound amplitude expressed?",
+    "options": [
+      "Hertz (Hz)",
+      "Watt (W)",
+      "Decibel (dB)",
+      "Meter per second (m/s)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-6-q023",
+    "lectureId": "phy-t-6",
+    "text": "Which formula is used to express relative amplitude in decibels?",
+    "options": [
+      "Relative amplitude (dB) = A1 × A2",
+      "Relative amplitude (dB) = 20 log (A2 / A1)",
+      "Relative amplitude (dB) = 10 × (A1 + A2)",
+      "Relative amplitude (dB) = A2 - A1"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q001",
+    "lectureId": "phy-t-7",
+    "text": "What is acoustic power in diagnostic ultrasound?",
+    "options": [
+      "The concentration of power through a specific area",
+      "The rate at which acoustic energy is generated",
+      "The height above the baseline",
+      "The loss of energy with depth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q002",
+    "lectureId": "phy-t-7",
+    "text": "What is the unit used to measure acoustic power in diagnostic ultrasound?",
+    "options": [
+      "Hertz (Hz)",
+      "Decibel (dB)",
+      "Watt (W)",
+      "Meter per second (m/s)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q003",
+    "lectureId": "phy-t-7",
+    "text": "Diagnostic ultrasound uses acoustic power in which range?",
+    "options": [
+      "Kilowatt (kW)",
+      "Megawatt (MW)",
+      "Milliwatt (mW)",
+      "Gigawatt (GW)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q004",
+    "lectureId": "phy-t-7",
+    "text": "How is ultrasound intensity defined?",
+    "options": [
+      "The rate at which acoustic energy is generated",
+      "The concentration of power passing through a specific area",
+      "The number of pulses per second",
+      "The bending of the ultrasound beam"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q005",
+    "lectureId": "phy-t-7",
+    "text": "What is the unit used to express ultrasound intensity?",
+    "options": [
+      "Watt (W)",
+      "Watts per square centimeter (W/cm²)",
+      "Decibel per centimeter (dB/cm)",
+      "Megahertz (MHz)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q006",
+    "lectureId": "phy-t-7",
+    "text": "Which factor is the primary factor for determining biological effects and safety of ultrasound?",
+    "options": [
+      "Acoustic power",
+      "Intensity",
+      "Pulse rate",
+      "Bandwidth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q007",
+    "lectureId": "phy-t-7",
+    "text": "Which intensity combination is used to assess the thermal (heat) effects of ultrasound?",
+    "options": [
+      "ISPPA (Pulse Average)",
+      "ISPTA (Temporal Average)",
+      "Pulse rate",
+      "Center frequency"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q008",
+    "lectureId": "phy-t-7",
+    "text": "ISPPA (Pulse Average) is used to assess which type of biological effect?",
+    "options": [
+      "Thermal effect due to energy accumulation",
+      "Mechanical effect leading to cavitation or mechanical stress",
+      "Refraction effect",
+      "Scattering effect"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q009",
+    "lectureId": "phy-t-7",
+    "text": "Which statement correctly describes the ISPTA and ISPPA intensity measurements?",
+    "options": [
+      "ISPTA measures the strength of a single pulse at the focused spot, while ISPPA measures the total accumulated energy at the hottest spot",
+      "ISPTA measures the total accumulated energy at the hottest spot, while ISPPA measures the strength of a single pulse at the focused spot",
+      "Both measure the attenuation coefficient of the tissue",
+      "Both measure the pulse rate of the generator"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q010",
+    "lectureId": "phy-t-7",
+    "text": "Which interaction of ultrasound with tissue is essential for image formation?",
+    "options": [
+      "Absorption",
+      "Reflection",
+      "Attenuation",
+      "Refraction"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q011",
+    "lectureId": "phy-t-7",
+    "text": "How is attenuation defined in ultrasound physics?",
+    "options": [
+      "The constant loss of energy of the ultrasound wave as it travels through the medium",
+      "The bending of the beam at an oblique interface",
+      "The increase in intensity with depth",
+      "The conversion of heat into sound"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-7-q012",
+    "lectureId": "phy-t-7",
+    "text": "Attenuation is the net result of which three main phenomena?",
+    "options": [
+      "Compression, rarefaction and refraction",
+      "Absorption, reflection and scattering",
+      "Amplification, gain and display",
+      "Frequency, velocity and wavelength"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q013",
+    "lectureId": "phy-t-7",
+    "text": "How does attenuation change with the distance traveled from the transducer?",
+    "options": [
+      "It decreases",
+      "It increases",
+      "It remains constant",
+      "It becomes zero"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q014",
+    "lectureId": "phy-t-7",
+    "text": "Why does attenuation increase in less uniform (inhomogeneous) media?",
+    "options": [
+      "Due to lower frequency",
+      "Due to greater acoustic impedance mismatch",
+      "Due to higher water content",
+      "Due to shorter distance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q015",
+    "lectureId": "phy-t-7",
+    "text": "How does attenuation change with increasing ultrasound frequency?",
+    "options": [
+      "It decreases",
+      "It remains the same",
+      "It increases",
+      "It becomes negative"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q016",
+    "lectureId": "phy-t-7",
+    "text": "In which structures is the attenuation coefficient (α) significantly higher?",
+    "options": [
+      "Water, cysts and bladder",
+      "Bone and air-filled structures like the lungs",
+      "Blood and fluids",
+      "Fat and soft tissue only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q017",
+    "lectureId": "phy-t-7",
+    "text": "In soft tissue, the attenuation due to absorption is approximately:",
+    "options": [
+      "0.002",
+      "0.18",
+      "0.5",
+      "40"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q018",
+    "lectureId": "phy-t-7",
+    "text": "Through a thickness of material (x), attenuation in decibels is given by:",
+    "options": [
+      "Attenuation (dB) = α × f × x",
+      "Attenuation (dB) = α + f + x",
+      "Attenuation (dB) = f / (α × x)",
+      "Attenuation (dB) = 20 log (A2 / A1)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-t-7-q019",
+    "lectureId": "phy-t-7",
+    "text": "According to Table 2.2, which tissue has the highest attenuation coefficient (40 dB/cm)?",
+    "options": [
+      "Bone",
+      "Air",
+      "Lung",
+      "Muscle"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q020",
+    "lectureId": "phy-t-7",
+    "text": "According to Table 2.2, which material has the lowest attenuation coefficient (0.002 dB/cm)?",
+    "options": [
+      "Blood",
+      "Water",
+      "Fat",
+      "Kidney"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q021",
+    "lectureId": "phy-t-7",
+    "text": "What is the main form of attenuation as ultrasound travels through soft tissue?",
+    "options": [
+      "Reflection",
+      "Scattering",
+      "Absorption",
+      "Refraction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q022",
+    "lectureId": "phy-t-7",
+    "text": "During absorption in soft tissue, the ultrasound energy is converted into:",
+    "options": [
+      "Light",
+      "Heat",
+      "Electrical current",
+      "Magnetic field"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q023",
+    "lectureId": "phy-t-7",
+    "text": "How does sound intensity in soft tissue decrease with depth?",
+    "options": [
+      "Linearly",
+      "Exponentially",
+      "It does not decrease",
+      "It increases with depth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q024",
+    "lectureId": "phy-t-7",
+    "text": "Reflection occurs when the ultrasound wave strikes:",
+    "options": [
+      "Very small structures smaller than the wavelength",
+      "A large, smooth interface much larger than the wavelength",
+      "An oblique interface with equal velocities",
+      "Only fluid-filled structures"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q025",
+    "lectureId": "phy-t-7",
+    "text": "How is Acoustic Impedance defined?",
+    "options": [
+      "The constant loss of energy as sound travels through a medium",
+      "A physical property of a material that determines its resistance to the passage of sound waves",
+      "The bending of the beam at an oblique angle",
+      "The concentration of power through a specific area"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q026",
+    "lectureId": "phy-t-7",
+    "text": "The brightness of the returning echo on the image depends on the difference in:",
+    "options": [
+      "Temperature between the two tissues",
+      "Pulse rate between the two tissues",
+      "Acoustic impedance between the two tissues",
+      "Color between the two tissues"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q027",
+    "lectureId": "phy-t-7",
+    "text": "What happens to reflection when the acoustic impedance mismatch increases?",
+    "options": [
+      "Reflection becomes weaker",
+      "Reflection stops completely",
+      "Reflection becomes stronger",
+      "Reflection becomes refraction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q028",
+    "lectureId": "phy-t-7",
+    "text": "According to the law of reflection, which statement is correct?",
+    "options": [
+      "The angle of incidence is greater than the angle of reflection",
+      "The angle of reflection is always 90°",
+      "The angle of incidence equals the angle of reflection",
+      "The angle of incidence equals zero"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q029",
+    "lectureId": "phy-t-7",
+    "text": "Scattering occurs when the ultrasound wave strikes:",
+    "options": [
+      "A large, smooth interface such as bone",
+      "Fluid-filled cysts only",
+      "Very small structures smaller than the wavelength, such as red blood cells",
+      "The transducer surface"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q030",
+    "lectureId": "phy-t-7",
+    "text": "Which type of scattering occurs at interfaces involving structures of small dimensions?",
+    "options": [
+      "Compton scattering",
+      "Thomson scattering",
+      "Rayleigh scattering",
+      "Bragg scattering"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q031",
+    "lectureId": "phy-t-7",
+    "text": "Scattering depends on which of the following?",
+    "options": [
+      "Only the color of the tissue",
+      "The size and number of scatterers",
+      "Only the gain setting",
+      "Only the Curie temperature"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q032",
+    "lectureId": "phy-t-7",
+    "text": "Refraction occurs when the ultrasound beam crosses an interface at an oblique angle between two tissues with:",
+    "options": [
+      "Equal sound velocities",
+      "Equal acoustic impedances",
+      "Different sound propagation velocities (υ1 ≠ υ2)",
+      "Zero attenuation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-t-7-q033",
+    "lectureId": "phy-t-7",
+    "text": "Why is refraction undesirable in ultrasound imaging?",
+    "options": [
+      "It increases the image resolution",
+      "It increases the pulse rate",
+      "It causes spatial distortion, displaying structures in the wrong location",
+      "It converts sound energy into heat"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q001",
+    "lectureId": "phy-p",
+    "text": "What is the primary function of piezoelectric crystals in an ultrasound transducer?",
+    "options": [
+      "They only generate electrical voltage from sound waves",
+      "They only produce ultrasonic waves from electrical voltage",
+      "They convert both electrical voltage to sound waves and vice versa",
+      "They amplify existing sound waves without any conversion"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q002",
+    "lectureId": "phy-p",
+    "text": "The principle on which the ultrasound transducer operates is the:",
+    "options": [
+      "Photoelectric effect",
+      "Crystalline effect",
+      "Piezoelectric effect",
+      "Transducer effect"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q003",
+    "lectureId": "phy-p",
+    "text": "How does frequency affect ultrasound imaging?",
+    "options": [
+      "Higher frequencies give better resolution but less penetration",
+      "Lower frequencies give better resolution and deeper penetration",
+      "Frequency has no effect on image quality or penetration",
+      "Higher frequencies give both better resolution and deeper penetration"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q004",
+    "lectureId": "phy-p",
+    "text": "Which step will most improve image quality?",
+    "options": [
+      "Increasing the depth",
+      "Reducing the frequency",
+      "Moving the screen",
+      "Increasing the frequency"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "phy-p-q005",
+    "lectureId": "phy-p",
+    "text": "For diagnostic uses, the ultrasound frequency is usually between:",
+    "options": [
+      "2-16MHz",
+      "2-18KHz",
+      "3-18MHz",
+      "2-18MHz"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "phy-p-q006",
+    "lectureId": "phy-p",
+    "text": "An ultrasound scan creates images of the inside of the body by using:",
+    "options": [
+      "High-frequency sound waves",
+      "Low-frequency sound waves",
+      "Ionizing radiation",
+      "Strong magnetic fields"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q007",
+    "lectureId": "phy-p",
+    "text": "Human ears respond to sound in the frequency range of about:",
+    "options": [
+      "2 to 200 Hz",
+      "20 to 20,000 Hz",
+      "20 to 200 kHz",
+      "2 to 18 MHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q008",
+    "lectureId": "phy-p",
+    "text": "Frequencies above which value are called ultrasound?",
+    "options": [
+      "20 Hz",
+      "2 kHz",
+      "20 kHz",
+      "200 kHz"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q009",
+    "lectureId": "phy-p",
+    "text": "The piezoelectric effect was discovered in 1880 by:",
+    "options": [
+      "Christian Doppler",
+      "Hermann von Helmholtz",
+      "Jacques and Pierre Curie",
+      "Heinrich Hertz"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q010",
+    "lectureId": "phy-p",
+    "text": "The piezoelectric effect was discovered during studies of electrical charge generation by crystals such as:",
+    "options": [
+      "Copper",
+      "Graphite",
+      "Quartz",
+      "Iron"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q011",
+    "lectureId": "phy-p",
+    "text": "Ultrasound scans are safe because they:",
+    "options": [
+      "Do not use ionizing radiation",
+      "Use low-dose X-rays",
+      "Use a strong magnetic field",
+      "Need special preparation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q012",
+    "lectureId": "phy-p",
+    "text": "In the principle of work, the ultrasound source sends a beam of pulses into the body with a frequency of:",
+    "options": [
+      "20 to 20,000 Hz",
+      "1 to 5 MHz",
+      "40 kHz",
+      "2 to 18 GHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q013",
+    "lectureId": "phy-p",
+    "text": "To capture an image, ultrasound uses gel and a small probe placed directly on the skin, called a:",
+    "options": [
+      "Prism",
+      "Transducer",
+      "Reflector",
+      "Dynamometer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q014",
+    "lectureId": "phy-p",
+    "text": "An ultrasound wave may be described as:",
+    "options": [
+      "A longitudinal wave",
+      "A transverse wave",
+      "electromagnetic wave",
+      "none of the choices above"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q015",
+    "lectureId": "phy-p",
+    "text": "What are the main components of a longitudinal wave?",
+    "options": [
+      "Nodes and antinodes",
+      "Crests and valleys",
+      "Frequency and wavelength",
+      "Compression and rarefaction"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "phy-p-q016",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: What is the aim of the absorption of ultrasonic in air experiment?",
+    "options": [
+      "To determine the wavelength of ultrasound in air",
+      "To confirm the law of absorption and determine the absorption coefficient",
+      "To study the Doppler effect and the flow velocity",
+      "To investigate the magnetic moment in a magnetic field"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q017",
+    "lectureId": "phy-p",
+    "text": "Experiments 1 and 2: The power supply for the ultrasonic unit is:",
+    "options": [
+      "5 VDC, 12 W",
+      "12 VAC, 5 W",
+      "200 VDC, 12 A",
+      "18 VDC, 50 A"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q018",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: The type of current supplied by the power supply of the ultrasonic unit is:",
+    "options": [
+      "Alternating current (AC)",
+      "Direct current (DC)",
+      "Both AC and DC",
+      "Pulsed current"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q019",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: Which instrument is part of the apparatus of this experiment?",
+    "options": [
+      "Torsion dynamometer",
+      "Centrifugal pump",
+      "Digital multimeter",
+      "Helmholtz coils"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q020",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: The function of the digital multimeter is to measure the:",
+    "options": [
+      "Current",
+      "Resistance",
+      "Voltage",
+      "Frequency"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q021",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: The measurement starts with a distance between the transmitter and receiver of:",
+    "options": [
+      "5 mm",
+      "100 cm",
+      "40 cm",
+      "150 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q022",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: After the starting distance, the distance between the transmitter and receiver is increased in steps of:",
+    "options": [
+      "0.2 mm",
+      "1–2 cm",
+      "5–10 cm",
+      "25–30 cm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q023",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: Ultrasonic waves need a material medium to propagate. The medium used in this experiment is:",
+    "options": [
+      "Air",
+      "Water",
+      "Vacuum",
+      "Gel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q024",
+    "lectureId": "phy-p",
+    "text": "Unlike longitudinal sound waves, transverse electromagnetic waves can propagate in:",
+    "options": [
+      "Air only",
+      "A vacuum",
+      "Solids only",
+      "Water only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q025",
+    "lectureId": "phy-p",
+    "text": "Along the propagation path, the amplitude and intensity of the sound wave:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain constant",
+      "Become double"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q026",
+    "lectureId": "phy-p",
+    "text": "In the law of absorption, the symbol α (alpha) represents the:",
+    "options": [
+      "Doppler angle",
+      "Absorption coefficient",
+      "Wavelength",
+      "Initial amplitude"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q027",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: The absorption coefficient α has a fixed value under which experimental conditions?",
+    "options": [
+      "f = 40 kHz, T = 20 °C, relative humidity 50%",
+      "f = 20 kHz, T = 40 °C, relative humidity 35%",
+      "f = 2 MHz, T = 20 °C, relative humidity 100%",
+      "f = 40 kHz, T = 37 °C, relative humidity 20%"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q028",
+    "lectureId": "phy-p",
+    "text": "Experiment 1: The shape of the ultrasonic waves in this experiment is:",
+    "options": [
+      "Spherical waves",
+      "Plane waves",
+      "Standing waves",
+      "Transverse waves"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q029",
+    "lectureId": "phy-p",
+    "text": "Which statement best describes the relationship between frequency and wavelength in ultrasonic waves?",
+    "options": [
+      "They are directly proportional",
+      "They are inversely proportional",
+      "They are independent of each other",
+      "They are exponentially related"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q030",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: What is the aim of this experiment?",
+    "options": [
+      "To confirm the law of absorption of ultrasound in air",
+      "To determine the wavelength of ultrasound in air",
+      "To study the Doppler effect in a liquid flow",
+      "To investigate the magnetic moment in a field"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q031",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The ultrasonic wave is subjected to surface reflection from a:",
+    "options": [
+      "Glass prism",
+      "Metal plate",
+      "Water surface",
+      "Helmholtz coil"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q032",
+    "lectureId": "phy-p",
+    "text": "The reflected wave superimposes on the incident wave, coincident in ___, to form a standing wave.",
+    "options": [
+      "Speed and direction",
+      "Energy and direction",
+      "Phase and amplitude",
+      "Wavelength and direction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q033",
+    "lectureId": "phy-p",
+    "text": "In ideal reflection, the incident and reflected waves have the same:",
+    "options": [
+      "Frequency and amplitude",
+      "Frequency and direction",
+      "Amplitude and direction",
+      "Intensity and direction"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q034",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: In ideal reflection, the wave is reflected from the screen:",
+    "options": [
+      "With loss of half its energy",
+      "Without loss of energy",
+      "With a change in its frequency",
+      "With complete absorption"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q035",
+    "lectureId": "phy-p",
+    "text": "Superposition of the incident pressure wave P1 and the reflected pressure wave P2 forms a standing wave, where:",
+    "options": [
+      "P = P1 − P2",
+      "P = P1 × P2",
+      "P = P1 + P2",
+      "P = P1 / P2"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q036",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The intensity is measured by a:",
+    "options": [
+      "Fixed ultrasonic transmitter",
+      "Movable ultrasonic receiver",
+      "Fixed metal screen",
+      "Torsion dynamometer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q037",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The function of the receiver is to:",
+    "options": [
+      "Send ultrasonic waves toward the screen",
+      "Reflect the waves back toward the transmitter",
+      "Convert the waves into an electrical signal",
+      "Measure the voltage of the signal"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q038",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The receiver is moved towards the transmitter in steps of:",
+    "options": [
+      "0.2 mm",
+      "25 mm",
+      "5 cm",
+      "5–10 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q039",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The distance between the transmitter and the reflector screen (and between the receiver and the screen) is:",
+    "options": [
+      "5–10 cm (2 cm)",
+      "15–20 cm (10 cm)",
+      "25–30 cm (5 cm)",
+      "40–50 cm (25 cm)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q040",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: What is the frequency used in this experiment?",
+    "options": [
+      "20 kHz",
+      "40 kHz",
+      "2 MHz",
+      "343 kHz"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q041",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: What is the speed of sound in air at 20 °C?",
+    "options": [
+      "330 m/s",
+      "343.4 m/s",
+      "1480 m/s",
+      "1540 m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q042",
+    "lectureId": "phy-p",
+    "text": "The relationship between speed, frequency and wavelength is:",
+    "options": [
+      "v = f / λ",
+      "v = f × λ",
+      "v = λ / f",
+      "v = f + λ"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q043",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The distance between neighbouring pressure is:",
+    "options": [
+      "λ/4",
+      "λ",
+      "λ/2",
+      "2λ"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q044",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: The important law for calculating the wavelength is:",
+    "options": [
+      "λ = Δx / 2",
+      "λ = 2Δx",
+      "λ = Δx",
+      "λ = 4Δx"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q045",
+    "lectureId": "phy-p",
+    "text": "At the maxima, the pressure amplitude of the standing wave is ___ that of a single wave.",
+    "options": [
+      "Half",
+      "Equal to",
+      "Double",
+      "Zero"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q046",
+    "lectureId": "phy-p",
+    "text": "In a standing wave, antinodes are the positions of:",
+    "options": [
+      "Minimum amplitude due to destructive interference",
+      "Maximum amplitude due to constructive interference",
+      "Zero amplitude due to constructive interference",
+      "Maximum amplitude due to destructive interference"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q047",
+    "lectureId": "phy-p",
+    "text": "Experiment 2: On the digital multimeter, the position of an antinode is indicated by the:",
+    "options": [
+      "Lowest voltage reading",
+      "Highest voltage reading",
+      "Zero current reading",
+      "Constant resistance reading"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q048",
+    "lectureId": "phy-p",
+    "text": "What is the length of the optical profile-bench used in Experiment 1 and Experiment 2, respectively?",
+    "options": [
+      "60 cm and 150 cm",
+      "150 cm and 60 cm",
+      "100 cm and 30 cm",
+      "150 cm and 150 cm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q049",
+    "lectureId": "phy-p",
+    "text": "What is the main difference between longitudinal and transverse waves?",
+    "options": [
+      "In longitudinal waves, particles vibrate perpendicular to the direction of propagation",
+      "In longitudinal waves, particles vibrate parallel to the direction of propagation",
+      "Transverse waves always need a medium to propagate",
+      "Longitudinal waves can propagate in a vacuum"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q050",
+    "lectureId": "phy-p",
+    "text": "What is the Doppler effect?",
+    "options": [
+      "A change in wave amplitude when an observer moves",
+      "A change in wave frequency relative to an observer's motion",
+      "A change in wave speed in different mediums",
+      "A change in wave direction due to reflection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q051",
+    "lectureId": "phy-p",
+    "text": "Which medical application best demonstrates the use of the Doppler effect?",
+    "options": [
+      "X-ray imaging of broken bones",
+      "MRI scanning of the brain",
+      "Monitoring fetal heartbeat using ultrasound",
+      "CT scanning of internal organs"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q052",
+    "lectureId": "phy-p",
+    "text": "What is a key limitation of the Doppler Effect?",
+    "options": [
+      "It only works when velocities are much less than the speed of sound",
+      "It only works when velocities are more than the velocity of sound",
+      "It only works when velocities are equal to the velocity of sound",
+      "It only functions at high temperatures"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q053",
+    "lectureId": "phy-p",
+    "text": "The reason for the Doppler effect is that when the source moves towards the observer, each wave crest is emitted from a position:",
+    "options": [
+      "Farther from the observer",
+      "Closer to the observer",
+      "Exactly at the observer",
+      "At a random position"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q054",
+    "lectureId": "phy-p",
+    "text": "Experiment 3: What is the aim of this experiment?",
+    "options": [
+      "To determine the wavelength of ultrasound in air",
+      "To confirm the law of absorption in air",
+      "To relate the Doppler effect to flow velocity or angle",
+      "To determine the torque in a uniform magnetic field"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q055",
+    "lectureId": "phy-p",
+    "text": "Experiment 3: What is the frequency of the ultrasonic probe used?",
+    "options": [
+      "40 kHz",
+      "1 MHz",
+      "2 MHz",
+      "18 MHz"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q056",
+    "lectureId": "phy-p",
+    "text": "Experiment 3: At the centrifugal pump, the three flow velocities are set at:",
+    "options": [
+      "5%, 10%, 15%",
+      "30%, 50%, 70%",
+      "80%, 90%, 100%",
+      "1%, 2%, 3%"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q057",
+    "lectureId": "phy-p",
+    "text": "Experiment 3: For each flow velocity, the frequency shift is measured at which angles (αp)?",
+    "options": [
+      "0°, 90°, 180°",
+      "120°, 150°, 170°",
+      "15°, 30°, 60°",
+      "1°, 2°, 3°"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q058",
+    "lectureId": "phy-p",
+    "text": "Which of the following is true about gauging the capacity in litres?",
+    "options": [
+      "It measures the time needed to fill a vessel of known volume",
+      "It is not suitable for continuous measurements",
+      "It is used for calibrating other measuring methods in laboratories",
+      "All of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "phy-p-q059",
+    "lectureId": "phy-p",
+    "text": "Floats and rotary-vane flow meters depend on ___, so they must be recalibrated for every new liquid.",
+    "options": [
+      "Temperature",
+      "Viscosity",
+      "Pressure",
+      "Sound velocity"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q060",
+    "lectureId": "phy-p",
+    "text": "Rotary-vane flow meters are used with:",
+    "options": [
+      "Liquids only",
+      "Liquids and gases",
+      "Gases only",
+      "Solids and liquids"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q061",
+    "lectureId": "phy-p",
+    "text": "Which type of flow meter is the most widely used?",
+    "options": [
+      "Floats",
+      "Rotary-vane",
+      "Ultrasonic (time of flight)",
+      "Gauging the capacity in litres"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q062",
+    "lectureId": "phy-p",
+    "text": "The Doppler method measures the frequency shift when the sound wave is:",
+    "options": [
+      "Passed through a vacuum",
+      "Scattered at small particles or impurities",
+      "Stopped by a magnetic field",
+      "Converted into X-rays"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q063",
+    "lectureId": "phy-p",
+    "text": "In medical diagnosis, the Doppler effect is used to examine motions and moving structures by two methods:",
+    "options": [
+      "A-mode and B-mode",
+      "CW (continuous wave) and PW (pulsed wave)",
+      "Transmission and reflection modes",
+      "Plane-wave and spherical-wave"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q064",
+    "lectureId": "phy-p",
+    "text": "Which technique detects blood flow in arteries and veins, qualitatively and quantitatively, in a non-invasive manner?",
+    "options": [
+      "X-ray radiography",
+      "Bone densitometry",
+      "Doppler sonography",
+      "Fluoroscopy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q065",
+    "lectureId": "phy-p",
+    "text": "In the Doppler angle equation, αp represents the:",
+    "options": [
+      "Angle of incidence",
+      "Absorption coefficient",
+      "Flow velocity",
+      "Sound frequency"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q066",
+    "lectureId": "phy-p",
+    "text": "In the Doppler angle equation, the sound velocities in the prism (CP) and in the liquid (CL) are, respectively:",
+    "options": [
+      "343 m/s and 343 m/s",
+      "2670 m/s and 1800 m/s",
+      "1540 m/s and 330 m/s",
+      "40 m/s and 18 m/s"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q067",
+    "lectureId": "phy-p",
+    "text": "Experiment 4: What is the aim of this experiment?",
+    "options": [
+      "To determine the wavelength of ultrasound in air",
+      "To investigate the magnetic moment in a magnetic field",
+      "To relate the Doppler effect to the flow velocity",
+      "To confirm the law of absorption of ultrasound in air"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q068",
+    "lectureId": "phy-p",
+    "text": "Experiment 4: In the Helmholtz arrangement, a uniform magnetic field is produced by two coils whose:",
+    "options": [
+      "Radius equals the distance between them",
+      "Radius is double the distance between them",
+      "Distance is double their diameter",
+      "Radius is half the distance between them"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q069",
+    "lectureId": "phy-p",
+    "text": "Experiment 4: Which torsion dynamometer is used in this experiment?",
+    "options": [
+      "5 N",
+      "50 N",
+      "0.01 N",
+      "500 N"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q070",
+    "lectureId": "phy-p",
+    "text": "Which equation represents the torque on a magnetic moment in a magnetic field?",
+    "options": [
+      "T = m / B",
+      "T = m + B",
+      "T = m × B",
+      "T = B / m"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "phy-p-q071",
+    "lectureId": "phy-p",
+    "text": "The magnetic moment of the conductor loop (ring) is given by:",
+    "options": [
+      "m = I · n · A",
+      "m = I / (n · A)",
+      "m = I + n + A",
+      "m = n / (I · A)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q072",
+    "lectureId": "phy-p",
+    "text": "Experiment 4: For a conductor loop of any shape, the magnetic moment is defined as:",
+    "options": [
+      "m⃗ = (I/2) ∮ r⃗ · dr⃗",
+      "m⃗ = (I/2) ∮ r⃗ × dr⃗ = I ∮ dA⃗",
+      "m⃗ = 2I ∮ r⃗ × dr⃗",
+      "m⃗ = (1/2I) ∮ r⃗ × dr⃗"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q073",
+    "lectureId": "phy-p",
+    "text": "Experiment 4: During continuous operation, the current in the Helmholtz coils should not exceed:",
+    "options": [
+      "1 A",
+      "3 A",
+      "6 A",
+      "12 A"
+    ],
+    "correct": 1
+  }
+]
