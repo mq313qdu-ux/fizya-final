@@ -1,5 +1,5 @@
 /* «بدون إنترنت»: the button on top of the home page and its window of three steps */
-.offline-btn { display: inline-flex; align-items: center; gap: 7px; height: 45px; padding: 0 17px; border: 0; border-radius: 23px; background: #fff; color: #3730a3; font: 800 .95rem 'Cairo', 'Tajawal', sans-serif; white-space: nowrap; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .15); transition: transform .2s; }
+.offline-btn { position: fixed; top: 20px; right: 20px; display: inline-flex; align-items: center; gap: 7px; height: 45px; padding: 0 17px; border: 0; border-radius: 23px; background: #fff; color: #3730a3; font: 800 .95rem 'Cairo', 'Tajawal', sans-serif; white-space: nowrap; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .15); transition: transform .2s; }
 .offline-btn svg { width: 1.25em; height: 1.25em; flex: none; } .offline-btn:active { transform: scale(.96); } .offline-btn:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 2px; }
 .offline-btn.ready { color: #047857; }
 .dark-mode .offline-btn { background: #2c3e50; color: #c7d2fe; } .dark-mode .offline-btn.ready { color: #6ee7b7; }
@@ -17,4 +17,5 @@
 .modal.dlg.off .off-note { margin-top: 10px; font-size: .92rem; } .modal.dlg.off .off-err { color: #be123c; font-weight: 700; } .dark .modal.dlg.off .off-err { color: #fda4af; }
 .off-load { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; font-size: .95rem; font-weight: 600; color: var(--s); } .off-pct { color: var(--i); font-variant-numeric: tabular-nums; } .off-bar i { transition: width .2s; }
 @media (max-width: 720px) { .header:has(~ #nav) { padding-top: 64px; } }
+@media (max-width: 768px) { .offline-btn { top: 10px; right: 10px; } }
 @media (max-width: 600px) { .offline-btn { height: 38px; padding: 0 13px; font-size: .88rem; } }
