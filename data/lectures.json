@@ -3,7 +3,7 @@
     "id": "phy-t-4",
     "title": "Ultrasound Imaging Systems",
     "label": "المحاضرة 4",
-    "section": "مرشحات الفيزياء النظري",
+    "section": "مرشحات النظري",
     "order": 1,
     "icon": "📘"
   },
@@ -11,7 +11,7 @@
     "id": "phy-t-5",
     "title": "Ultrasound Modalities",
     "label": "المحاضرة 5",
-    "section": "مرشحات الفيزياء النظري",
+    "section": "مرشحات النظري",
     "order": 2,
     "icon": "📗"
   },
@@ -19,7 +19,7 @@
     "id": "phy-t-6",
     "title": "Ultrasound Characteristics",
     "label": "المحاضرة 6",
-    "section": "مرشحات الفيزياء النظري",
+    "section": "مرشحات النظري",
     "order": 3,
     "icon": "📙"
   },
@@ -27,7 +27,7 @@
     "id": "phy-t-7",
     "title": "Interactions of Ultrasound with Tissue",
     "label": "المحاضرة 7",
-    "section": "مرشحات الفيزياء النظري",
+    "section": "مرشحات النظري",
     "order": 4,
     "icon": "📕"
   },

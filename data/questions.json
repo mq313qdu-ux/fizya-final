@@ -48,6 +48,18 @@
     "correct": 2
   },
   {
+    "id": "phy-t-4-q022",
+    "lectureId": "phy-t-4",
+    "text": "Which component of the ultrasound imaging system controls the scanning of the ultrasound beam over the body section being imaged?",
+    "options": [
+      "Scan Generator",
+      "Amplifier",
+      "Scan Converter",
+      "Image Processor"
+    ],
+    "correct": 0
+  },
+  {
     "id": "phy-t-4-q005",
     "lectureId": "phy-t-4",
     "text": "What is the main function of the Scan Converter?",
@@ -168,6 +180,18 @@
     "correct": 1
   },
   {
+    "id": "phy-t-4-q023",
+    "lectureId": "phy-t-4",
+    "text": "Why is temperature considered a critical factor in ultrasonic gauging?",
+    "options": [
+      "It affects the safety and efficiency of transducers",
+      "It determines the required thickness range",
+      "It controls the brightness of the display monitor",
+      "It converts the scanning beam into a digital matrix"
+    ],
+    "correct": 0
+  },
+  {
     "id": "phy-t-4-q015",
     "lectureId": "phy-t-4",
     "text": "What does the abbreviation PZT stand for in common ultrasound transducers?",
@@ -238,6 +262,18 @@
       "Uniform sound velocity within the material"
     ],
     "correct": 2
+  },
+  {
+    "id": "phy-t-4-q024",
+    "lectureId": "phy-t-4",
+    "text": "Besides poor coupling and surface conditions, which factor negatively affects the accuracy of ultrasonic measurement?",
+    "options": [
+      "Sound attenuation and scattering",
+      "Proper calibration of the gauge",
+      "Smooth and parallel surfaces",
+      "Waterproof coating of the probe"
+    ],
+    "correct": 0
   },
   {
     "id": "phy-t-4-q021",
@@ -348,18 +384,6 @@
     "correct": 1
   },
   {
-    "id": "phy-t-5-q009",
-    "lectureId": "phy-t-5",
-    "text": "The bandwidth of a typical ultrasound pulse is dominated by a:",
-    "options": [
-      "Curie frequency",
-      "Pulse rate",
-      "Center frequency",
-      "Resonant wavelength"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-t-5-q010",
     "lectureId": "phy-t-5",
     "text": "What happens when a few hundred volts DC are suddenly applied to a piezoelectric transducer disk in contact with a medium?",
@@ -372,30 +396,6 @@
     "correct": 1
   },
   {
-    "id": "phy-t-5-q011",
-    "lectureId": "phy-t-5",
-    "text": "Due to which property of the material does the compressed layer expand and compress the adjacent layer?",
-    "options": [
-      "Temperature",
-      "Elasticity",
-      "Color",
-      "Electrical resistance"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-t-5-q012",
-    "lectureId": "phy-t-5",
-    "text": "As a compression wave travels with a velocity (υ) through the material, it is followed by a corresponding wave of:",
-    "options": [
-      "Reflection",
-      "Amplification",
-      "Decompression or rarefaction",
-      "Refraction"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-t-5-q013",
     "lectureId": "phy-t-5",
     "text": "Most modern ultrasound systems are designed based on which technique?",
@@ -406,18 +406,6 @@
       "Electromagnetic technique"
     ],
     "correct": 2
-  },
-  {
-    "id": "phy-t-5-q014",
-    "lectureId": "phy-t-5",
-    "text": "When ultrasound pulses encounter tissue interfaces, which phenomena produce pulse echoes?",
-    "options": [
-      "Absorption and heat generation",
-      "Reflection and scattering",
-      "Amplification and gain",
-      "Compression and Curie effect"
-    ],
-    "correct": 1
   },
   {
     "id": "phy-t-5-q015",
@@ -504,18 +492,6 @@
     "correct": 1
   },
   {
-    "id": "phy-t-5-q022",
-    "lectureId": "phy-t-5",
-    "text": "How is the ultrasound pulse scientifically defined?",
-    "options": [
-      "The relatively small volume of vibrating material that contains the energy at any given instant",
-      "The total number of electrical pulses produced per second",
-      "The distance traveled until the next compression",
-      "A continuous stream of vibrations without pauses"
-    ],
-    "correct": 0
-  },
-  {
     "id": "phy-t-5-q023",
     "lectureId": "phy-t-5",
     "text": "What occurs during the compression and rarefaction phases of a longitudinal ultrasound pulse?",
@@ -533,33 +509,9 @@
     "text": "How is frequency defined in ultrasound physics?",
     "options": [
       "The height above the baseline",
-      "The number of wavelengths passing per unit time",
+      "The number of wavelengths passing per unit time, measured in Hertz (Hz)",
       "The speed of sound through a medium",
       "The distance between two rarefactions"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-t-6-q002",
-    "lectureId": "phy-t-6",
-    "text": "Frequency is the number of wavelengths passing per unit time and is measured in:",
-    "options": [
-      "Decibel (dB)",
-      "Hertz (Hz)",
-      "Watt (W)",
-      "Meter per second (m/s)"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-t-6-q003",
-    "lectureId": "phy-t-6",
-    "text": "What is the frequency range used in diagnostic ultrasound?",
-    "options": [
-      "0.2 - 2 MHz",
-      "2 - 20 MHz",
-      "20 - 200 MHz",
-      "200 - 2000 MHz"
     ],
     "correct": 1
   },
@@ -612,6 +564,18 @@
     "correct": 1
   },
   {
+    "id": "phy-t-6-q024",
+    "lectureId": "phy-t-6",
+    "text": "Which factor determines the velocity of ultrasound in the body?",
+    "options": [
+      "The sound source (transducer) that generates the pulse",
+      "The intensity control selected by the operator",
+      "The material (tissue) through which the sound is passing",
+      "The resonant frequency of the piezoelectric crystal"
+    ],
+    "correct": 2
+  },
+  {
     "id": "phy-t-6-q008",
     "lectureId": "phy-t-6",
     "text": "Which equation correctly expresses the relationship of velocity (υ) to the medium's properties?",
@@ -660,28 +624,28 @@
     "correct": 2
   },
   {
-    "id": "phy-t-6-q012",
+    "id": "phy-t-6-q025",
     "lectureId": "phy-t-6",
-    "text": "Most ultrasound systems use an assumed velocity of 1540 m/sec to calculate the:",
+    "text": "Which term is defined as the distance sound travels during one cycle of vibration?",
     "options": [
-      "Depth of structures in the image",
-      "Frequency of the transducer",
-      "Amplitude of the pulse",
-      "Attenuation coefficient"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "phy-t-6-q013",
-    "lectureId": "phy-t-6",
-    "text": "In which materials will the displayed depths not be completely accurate?",
-    "options": [
-      "Soft tissue only",
-      "Fat and fluid",
-      "Any tissue with a velocity of 1540 m/s",
-      "No material at all"
+      "Pulse Duration",
+      "Wavelength (λ)",
+      "Amplitude (A)",
+      "Frequency (f)"
     ],
     "correct": 1
+  },
+  {
+    "id": "phy-t-6-q026",
+    "lectureId": "phy-t-6",
+    "text": "How is the wavelength measured in an ultrasound wave?",
+    "options": [
+      "As the distance between two adjacent areas of maximal compression or rarefaction",
+      "As the height above the baseline that represents maximal compression",
+      "As the time interval from the beginning to the end of a single pulse",
+      "As the number of wavelengths passing per unit time"
+    ],
+    "correct": 0
   },
   {
     "id": "phy-t-6-q014",
@@ -692,18 +656,6 @@
       "The material only",
       "Both the transducer (frequency) and the material (velocity)",
       "Neither the transducer nor the material"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-t-6-q015",
-    "lectureId": "phy-t-6",
-    "text": "Wavelength is the ratio of velocity to frequency, or the product of velocity and the:",
-    "options": [
-      "Amplitude",
-      "Intensity",
-      "Period",
-      "Pulse rate"
     ],
     "correct": 2
   },
@@ -744,50 +696,38 @@
     "correct": 1
   },
   {
-    "id": "phy-t-6-q019",
+    "id": "phy-t-6-q027",
     "lectureId": "phy-t-6",
-    "text": "How is amplitude defined in ultrasound physics?",
+    "text": "How is ultrasound wave penetration related to wavelength and frequency?",
     "options": [
-      "The number of wavelengths passing per unit time",
-      "The time from the beginning to the end of a pulse",
-      "The height above the baseline that represents maximal compression",
-      "The speed at which sound propagates"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-t-6-q020",
-    "lectureId": "phy-t-6",
-    "text": "Amplitude of the ultrasound pulse is related to its:",
-    "options": [
-      "Velocity in soft tissue",
-      "Wavelength only",
-      "Energy content or loudness",
-      "Pulse rate"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-t-6-q021",
-    "lectureId": "phy-t-6",
-    "text": "How can the operator control the amplitude of the pulse leaving the transducer?",
-    "options": [
-      "By changing the tissue type",
-      "Through the intensity control on the system",
-      "By increasing the Curie temperature",
-      "Through the digital storage device"
+      "It is inversely proportional to the wavelength and directly proportional to frequency",
+      "It is proportional to the wavelength and inversely proportional to frequency",
+      "It is independent of both the wavelength and the frequency",
+      "It is proportional to both the wavelength and the frequency"
     ],
     "correct": 1
+  },
+  {
+    "id": "phy-t-6-q028",
+    "lectureId": "phy-t-6",
+    "text": "Which term is defined as the height above the baseline that represents maximal compression?",
+    "options": [
+      "Frequency",
+      "Wavelength",
+      "Amplitude",
+      "Velocity"
+    ],
+    "correct": 2
   },
   {
     "id": "phy-t-6-q022",
     "lectureId": "phy-t-6",
     "text": "In what unit are changes in ultrasound amplitude expressed?",
     "options": [
-      "Hertz (Hz)",
-      "Watt (W)",
-      "Decibel (dB)",
-      "Meter per second (m/s)"
+      "Hertz (Hz), a frequency unit",
+      "Watt (W), a power unit",
+      "Decibel (dB), a logarithmic scale",
+      "Meter per second (m/s), a velocity unit"
     ],
     "correct": 2
   },
@@ -806,10 +746,10 @@
   {
     "id": "phy-t-7-q001",
     "lectureId": "phy-t-7",
-    "text": "What is acoustic power in diagnostic ultrasound?",
+    "text": "What is acoustic power (audio power) in diagnostic ultrasound?",
     "options": [
       "The concentration of power through a specific area",
-      "The rate at which acoustic energy is generated",
+      "The rate at which acoustic energy is generated (energy produced per unit time)",
       "The height above the baseline",
       "The loss of energy with depth"
     ],
@@ -818,7 +758,7 @@
   {
     "id": "phy-t-7-q002",
     "lectureId": "phy-t-7",
-    "text": "What is the unit used to measure acoustic power in diagnostic ultrasound?",
+    "text": "What is the unit used to measure acoustic power (audio power) in diagnostic ultrasound?",
     "options": [
       "Hertz (Hz)",
       "Decibel (dB)",
@@ -830,7 +770,7 @@
   {
     "id": "phy-t-7-q003",
     "lectureId": "phy-t-7",
-    "text": "Diagnostic ultrasound uses acoustic power in which range?",
+    "text": "Diagnostic ultrasound uses acoustic power (audio power) in which range?",
     "options": [
       "Kilowatt (kW)",
       "Megawatt (MW)",
@@ -857,7 +797,7 @@
     "text": "What is the unit used to express ultrasound intensity?",
     "options": [
       "Watt (W)",
-      "Watts per square centimeter (W/cm²)",
+      "Watts per square centimeter (W/cm²) or (mW/cm²)",
       "Decibel per centimeter (dB/cm)",
       "Megahertz (MHz)"
     ],
@@ -876,40 +816,16 @@
     "correct": 1
   },
   {
-    "id": "phy-t-7-q007",
+    "id": "phy-t-7-q034",
     "lectureId": "phy-t-7",
-    "text": "Which intensity combination is used to assess the thermal (heat) effects of ultrasound?",
+    "text": "Diagnostic ultrasound imaging relies on sending which type of pulses into the human body?",
     "options": [
-      "ISPPA (Pulse Average)",
-      "ISPTA (Temporal Average)",
-      "Pulse rate",
-      "Center frequency"
+      "High-frequency sound pulses",
+      "Low-frequency sound pulses",
+      "X-ray pulses",
+      "Magnetic pulses"
     ],
-    "correct": 1
-  },
-  {
-    "id": "phy-t-7-q008",
-    "lectureId": "phy-t-7",
-    "text": "ISPPA (Pulse Average) is used to assess which type of biological effect?",
-    "options": [
-      "Thermal effect due to energy accumulation",
-      "Mechanical effect leading to cavitation or mechanical stress",
-      "Refraction effect",
-      "Scattering effect"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-t-7-q009",
-    "lectureId": "phy-t-7",
-    "text": "Which statement correctly describes the ISPTA and ISPPA intensity measurements?",
-    "options": [
-      "ISPTA measures the strength of a single pulse at the focused spot, while ISPPA measures the total accumulated energy at the hottest spot",
-      "ISPTA measures the total accumulated energy at the hottest spot, while ISPPA measures the strength of a single pulse at the focused spot",
-      "Both measure the attenuation coefficient of the tissue",
-      "Both measure the pulse rate of the generator"
-    ],
-    "correct": 1
+    "correct": 0
   },
   {
     "id": "phy-t-7-q010",
@@ -924,11 +840,23 @@
     "correct": 1
   },
   {
+    "id": "phy-t-7-q035",
+    "lectureId": "phy-t-7",
+    "text": "Which interactions of ultrasound with tissue reduce image quality and penetration ability?",
+    "options": [
+      "Reflection and scattering",
+      "Compression and rarefaction",
+      "Absorption and attenuation",
+      "Amplification and gain"
+    ],
+    "correct": 2
+  },
+  {
     "id": "phy-t-7-q011",
     "lectureId": "phy-t-7",
     "text": "How is attenuation defined in ultrasound physics?",
     "options": [
-      "The constant loss of energy of the ultrasound wave as it travels through the medium",
+      "The constant loss of energy (decrease in intensity) of the ultrasound wave as it travels through the medium",
       "The bending of the beam at an oblique interface",
       "The increase in intensity with depth",
       "The conversion of heat into sound"
@@ -948,6 +876,18 @@
     "correct": 1
   },
   {
+    "id": "phy-t-7-q036",
+    "lectureId": "phy-t-7",
+    "text": "Which three factors affect the attenuation of the ultrasound wave?",
+    "options": [
+      "Gain, display and storage",
+      "Compression, rarefaction and refraction",
+      "Distance, inhomogeneity and frequency",
+      "Color, temperature and pulse rate"
+    ],
+    "correct": 2
+  },
+  {
     "id": "phy-t-7-q013",
     "lectureId": "phy-t-7",
     "text": "How does attenuation change with the distance traveled from the transducer?",
@@ -965,7 +905,7 @@
     "text": "Why does attenuation increase in less uniform (inhomogeneous) media?",
     "options": [
       "Due to lower frequency",
-      "Due to greater acoustic impedance mismatch",
+      "Due to greater acoustic impedance (sound resistance) mismatch",
       "Due to higher water content",
       "Due to shorter distance"
     ],
@@ -1020,26 +960,38 @@
     "correct": 0
   },
   {
-    "id": "phy-t-7-q019",
+    "id": "phy-t-7-q037",
     "lectureId": "phy-t-7",
-    "text": "According to Table 2.2, which tissue has the highest attenuation coefficient (40 dB/cm)?",
+    "text": "What does the very low attenuation of water indicate?",
     "options": [
-      "Bone",
-      "Air",
-      "Lung",
-      "Muscle"
+      "Water is a poor conductor of ultrasound",
+      "Water is a very good conductor of ultrasound",
+      "Water produces the strongest reflection",
+      "Water converts most sound energy into heat"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-t-7-q038",
+    "lectureId": "phy-t-7",
+    "text": "In which structures is attenuation low because they are fluid-filled?",
+    "options": [
+      "Bone and lungs",
+      "Muscle and kidney",
+      "Cysts and bladder",
+      "Fat and liver"
     ],
     "correct": 2
   },
   {
-    "id": "phy-t-7-q020",
+    "id": "phy-t-7-q039",
     "lectureId": "phy-t-7",
-    "text": "According to Table 2.2, which material has the lowest attenuation coefficient (0.002 dB/cm)?",
+    "text": "Which technique does the ultrasound system use to compensate for energy loss from echoes returning from deep structures?",
     "options": [
-      "Blood",
-      "Water",
-      "Fat",
-      "Kidney"
+      "Refraction",
+      "Depth Gain Compensation (DGC)",
+      "Scan conversion",
+      "Scattering"
     ],
     "correct": 1
   },
@@ -1068,16 +1020,28 @@
     "correct": 1
   },
   {
-    "id": "phy-t-7-q023",
+    "id": "phy-t-7-q040",
     "lectureId": "phy-t-7",
-    "text": "How does sound intensity in soft tissue decrease with depth?",
+    "text": "What is the mechanism of energy loss during absorption in soft tissue?",
     "options": [
-      "Linearly",
-      "Exponentially",
-      "It does not decrease",
-      "It increases with depth"
+      "Tissue particles vibrate, creating friction that results in loss of sound energy and generation of heat",
+      "The beam bends at an oblique interface and changes its direction",
+      "The wave strikes a large, smooth interface and returns to the transducer",
+      "The energy is scattered in many directions by very small structures"
     ],
-    "correct": 1
+    "correct": 0
+  },
+  {
+    "id": "phy-t-7-q041",
+    "lectureId": "phy-t-7",
+    "text": "Which two phenomena form the basis of the \"Pulse-Echo\" principle used to create an ultrasound image?",
+    "options": [
+      "Absorption and refraction",
+      "Attenuation and absorption",
+      "Reflection and scattering",
+      "Compression and rarefaction"
+    ],
+    "correct": 2
   },
   {
     "id": "phy-t-7-q024",
@@ -1085,7 +1049,7 @@
     "text": "Reflection occurs when the ultrasound wave strikes:",
     "options": [
       "Very small structures smaller than the wavelength",
-      "A large, smooth interface much larger than the wavelength",
+      "A large, smooth interface much larger than the wavelength, such as bone",
       "An oblique interface with equal velocities",
       "Only fluid-filled structures"
     ],
@@ -1094,7 +1058,7 @@
   {
     "id": "phy-t-7-q025",
     "lectureId": "phy-t-7",
-    "text": "How is Acoustic Impedance defined?",
+    "text": "How is Acoustic Impedance (sound/audio resistance) defined?",
     "options": [
       "The constant loss of energy as sound travels through a medium",
       "A physical property of a material that determines its resistance to the passage of sound waves",
@@ -1110,7 +1074,7 @@
     "options": [
       "Temperature between the two tissues",
       "Pulse rate between the two tissues",
-      "Acoustic impedance between the two tissues",
+      "Acoustic impedance (sound resistance) between the two tissues",
       "Color between the two tissues"
     ],
     "correct": 2
@@ -1118,7 +1082,7 @@
   {
     "id": "phy-t-7-q027",
     "lectureId": "phy-t-7",
-    "text": "What happens to reflection when the acoustic impedance mismatch increases?",
+    "text": "What happens to reflection when the acoustic impedance (sound resistance) mismatch increases?",
     "options": [
       "Reflection becomes weaker",
       "Reflection stops completely",
@@ -1140,26 +1104,14 @@
     "correct": 2
   },
   {
-    "id": "phy-t-7-q029",
+    "id": "phy-t-7-q042",
     "lectureId": "phy-t-7",
-    "text": "Scattering occurs when the ultrasound wave strikes:",
+    "text": "Scattering of the wave in many directions occurs when the ultrasound wave strikes:",
     "options": [
       "A large, smooth interface such as bone",
       "Fluid-filled cysts only",
       "Very small structures smaller than the wavelength, such as red blood cells",
       "The transducer surface"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-t-7-q030",
-    "lectureId": "phy-t-7",
-    "text": "Which type of scattering occurs at interfaces involving structures of small dimensions?",
-    "options": [
-      "Compton scattering",
-      "Thomson scattering",
-      "Rayleigh scattering",
-      "Bragg scattering"
     ],
     "correct": 2
   },
@@ -1176,13 +1128,25 @@
     "correct": 1
   },
   {
+    "id": "phy-t-7-q043",
+    "lectureId": "phy-t-7",
+    "text": "Which term describes the bending or change in direction of the ultrasound beam when it crosses an interface at an oblique (sloping) angle?",
+    "options": [
+      "Reflection",
+      "Refraction",
+      "Scattering",
+      "Absorption"
+    ],
+    "correct": 1
+  },
+  {
     "id": "phy-t-7-q032",
     "lectureId": "phy-t-7",
-    "text": "Refraction occurs when the ultrasound beam crosses an interface at an oblique angle between two tissues with:",
+    "text": "Refraction occurs when the ultrasound beam crosses an interface at an oblique (sloping) angle between two tissues with:",
     "options": [
       "Equal sound velocities",
       "Equal acoustic impedances",
-      "Different sound propagation velocities (υ1 ≠ υ2)",
+      "Different sound propagation (spread) velocities (υ1 ≠ υ2)",
       "Zero attenuation"
     ],
     "correct": 2
@@ -1194,7 +1158,7 @@
     "options": [
       "It increases the image resolution",
       "It increases the pulse rate",
-      "It causes spatial distortion, displaying structures in the wrong location",
+      "It causes spatial distortion in the image",
       "It converts sound energy into heat"
     ],
     "correct": 2
