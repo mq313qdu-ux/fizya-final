@@ -32,11 +32,43 @@
     "icon": "📕"
   },
   {
-    "id": "phy-p",
-    "title": "Physics Practical",
-    "label": "مرشحات الفيزياء العملي",
-    "section": "مرشحات الفيزياء العملي",
+    "id": "phy-p-1",
+    "title": "Principle of Working Sonar",
+    "label": "المحاضرة 1",
+    "section": "مرشحات العملي",
     "order": 5,
+    "icon": "📘"
+  },
+  {
+    "id": "phy-p-2",
+    "title": "EXPERIMENT 1: Absorption of Ultrasonic in Air",
+    "label": "المحاضرة 2",
+    "section": "مرشحات العملي",
+    "order": 6,
+    "icon": "📗"
+  },
+  {
+    "id": "phy-p-3",
+    "title": "EXPERIMENT 2: Stationary Ultrasonic Waves: Determination of Wavelength in Air",
+    "label": "المحاضرة 3",
+    "section": "مرشحات العملي",
+    "order": 7,
+    "icon": "📙"
+  },
+  {
+    "id": "phy-p-4",
+    "title": "EXPERIMENT 3: Ultrasonic Doppler Effect: Flow Measurements",
+    "label": "المحاضرة 4",
+    "section": "مرشحات العملي",
+    "order": 8,
+    "icon": "📕"
+  },
+  {
+    "id": "phy-p-5",
+    "title": "EXPERIMENT 4: Magnetic Moment in the Magnetic Field",
+    "label": "المحاضرة 5",
+    "section": "مرشحات العملي",
+    "order": 9,
     "icon": "📔"
   }
 ]

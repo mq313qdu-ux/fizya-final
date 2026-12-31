@@ -1164,68 +1164,8 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q001",
-    "lectureId": "phy-p",
-    "text": "What is the primary function of piezoelectric crystals in an ultrasound transducer?",
-    "options": [
-      "They only generate electrical voltage from sound waves",
-      "They only produce ultrasonic waves from electrical voltage",
-      "They convert both electrical voltage to sound waves and vice versa",
-      "They amplify existing sound waves without any conversion"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-p-q002",
-    "lectureId": "phy-p",
-    "text": "The principle on which the ultrasound transducer operates is the:",
-    "options": [
-      "Photoelectric effect",
-      "Crystalline effect",
-      "Piezoelectric effect",
-      "Transducer effect"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-p-q003",
-    "lectureId": "phy-p",
-    "text": "How does frequency affect ultrasound imaging?",
-    "options": [
-      "Higher frequencies give better resolution but less penetration",
-      "Lower frequencies give better resolution and deeper penetration",
-      "Frequency has no effect on image quality or penetration",
-      "Higher frequencies give both better resolution and deeper penetration"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q004",
-    "lectureId": "phy-p",
-    "text": "Which step will most improve image quality?",
-    "options": [
-      "Increasing the depth",
-      "Reducing the frequency",
-      "Moving the screen",
-      "Increasing the frequency"
-    ],
-    "correct": 3
-  },
-  {
-    "id": "phy-p-q005",
-    "lectureId": "phy-p",
-    "text": "For diagnostic uses, the ultrasound frequency is usually between:",
-    "options": [
-      "2-16MHz",
-      "2-18KHz",
-      "3-18MHz",
-      "2-18MHz"
-    ],
-    "correct": 3
-  },
-  {
     "id": "phy-p-q006",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "An ultrasound scan creates images of the inside of the body by using:",
     "options": [
       "High-frequency sound waves",
@@ -1236,8 +1176,20 @@
     "correct": 0
   },
   {
+    "id": "phy-p-q075",
+    "lectureId": "phy-p-1",
+    "text": "Which of the following is a use of diagnostic ultrasound?",
+    "options": [
+      "Treating bone fractures",
+      "Pregnancy (fetal) and biopsy",
+      "Producing X-ray images of the skull",
+      "Measuring the electrical activity of the brain"
+    ],
+    "correct": 1
+  },
+  {
     "id": "phy-p-q007",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "Human ears respond to sound in the frequency range of about:",
     "options": [
       "2 to 200 Hz",
@@ -1249,7 +1201,7 @@
   },
   {
     "id": "phy-p-q008",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "Frequencies above which value are called ultrasound?",
     "options": [
       "20 Hz",
@@ -1260,8 +1212,20 @@
     "correct": 2
   },
   {
+    "id": "phy-p-q076",
+    "lectureId": "phy-p-1",
+    "text": "For diagnostic uses, the ultrasound frequency is usually between:",
+    "options": [
+      "2-16MHz",
+      "2-18MHz (1-20 MHz)",
+      "3-18MHz",
+      "2-18KHz"
+    ],
+    "correct": 1
+  },
+  {
     "id": "phy-p-q009",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "The piezoelectric effect was discovered in 1880 by:",
     "options": [
       "Christian Doppler",
@@ -1273,7 +1237,7 @@
   },
   {
     "id": "phy-p-q010",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "The piezoelectric effect was discovered during studies of electrical charge generation by crystals such as:",
     "options": [
       "Copper",
@@ -1284,32 +1248,20 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q011",
-    "lectureId": "phy-p",
-    "text": "Ultrasound scans are safe because they:",
+    "id": "phy-p-q002",
+    "lectureId": "phy-p-1",
+    "text": "The principle on which the ultrasound transducer operates is the:",
     "options": [
-      "Do not use ionizing radiation",
-      "Use low-dose X-rays",
-      "Use a strong magnetic field",
-      "Need special preparation"
+      "Photoelectric effect",
+      "Crystalline effect",
+      "Piezoelectric effect",
+      "Transducer effect"
     ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q012",
-    "lectureId": "phy-p",
-    "text": "In the principle of work, the ultrasound source sends a beam of pulses into the body with a frequency of:",
-    "options": [
-      "20 to 20,000 Hz",
-      "1 to 5 MHz",
-      "40 kHz",
-      "2 to 18 GHz"
-    ],
-    "correct": 1
+    "correct": 2
   },
   {
     "id": "phy-p-q013",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-1",
     "text": "To capture an image, ultrasound uses gel and a small probe placed directly on the skin, called a:",
     "options": [
       "Prism",
@@ -1320,32 +1272,20 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q014",
-    "lectureId": "phy-p",
-    "text": "An ultrasound wave may be described as:",
+    "id": "phy-p-q077",
+    "lectureId": "phy-p-1",
+    "text": "The ultrasound source sends a beam of pulses into the body with a frequency of:",
     "options": [
-      "A longitudinal wave",
-      "A transverse wave",
-      "electromagnetic wave",
-      "none of the choices above"
+      "20 to 20,000 Hz",
+      "1 to 5 MHz",
+      "40 kHz",
+      "2 to 18 GHz"
     ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q015",
-    "lectureId": "phy-p",
-    "text": "What are the main components of a longitudinal wave?",
-    "options": [
-      "Nodes and antinodes",
-      "Crests and valleys",
-      "Frequency and wavelength",
-      "Compression and rarefaction"
-    ],
-    "correct": 3
+    "correct": 1
   },
   {
     "id": "phy-p-q016",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiment 1: What is the aim of the absorption of ultrasonic in air experiment?",
     "options": [
       "To determine the wavelength of ultrasound in air",
@@ -1357,7 +1297,7 @@
   },
   {
     "id": "phy-p-q017",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiments 1 and 2: The power supply for the ultrasonic unit is:",
     "options": [
       "5 VDC, 12 W",
@@ -1369,7 +1309,7 @@
   },
   {
     "id": "phy-p-q018",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiment 1: The type of current supplied by the power supply of the ultrasonic unit is:",
     "options": [
       "Alternating current (AC)",
@@ -1380,9 +1320,9 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q019",
-    "lectureId": "phy-p",
-    "text": "Experiment 1: Which instrument is part of the apparatus of this experiment?",
+    "id": "phy-p-q078",
+    "lectureId": "phy-p-2",
+    "text": "Experiment 1: Which part of the apparatus of this experiment is used to measure the voltage?",
     "options": [
       "Torsion dynamometer",
       "Centrifugal pump",
@@ -1392,44 +1332,8 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q020",
-    "lectureId": "phy-p",
-    "text": "Experiment 1: The function of the digital multimeter is to measure the:",
-    "options": [
-      "Current",
-      "Resistance",
-      "Voltage",
-      "Frequency"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-p-q021",
-    "lectureId": "phy-p",
-    "text": "Experiment 1: The measurement starts with a distance between the transmitter and receiver of:",
-    "options": [
-      "5 mm",
-      "100 cm",
-      "40 cm",
-      "150 mm"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-p-q022",
-    "lectureId": "phy-p",
-    "text": "Experiment 1: After the starting distance, the distance between the transmitter and receiver is increased in steps of:",
-    "options": [
-      "0.2 mm",
-      "1–2 cm",
-      "5–10 cm",
-      "25–30 cm"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-p-q023",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiment 1: Ultrasonic waves need a material medium to propagate. The medium used in this experiment is:",
     "options": [
       "Air",
@@ -1440,8 +1344,20 @@
     "correct": 0
   },
   {
+    "id": "phy-p-q079",
+    "lectureId": "phy-p-2",
+    "text": "Sound and ultrasonic waves are examples of:",
+    "options": [
+      "A longitudinal wave",
+      "A transverse wave",
+      "An electromagnetic wave",
+      "None of the choices above"
+    ],
+    "correct": 0
+  },
+  {
     "id": "phy-p-q024",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Unlike longitudinal sound waves, transverse electromagnetic waves can propagate in:",
     "options": [
       "Air only",
@@ -1453,7 +1369,7 @@
   },
   {
     "id": "phy-p-q025",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Along the propagation path, the amplitude and intensity of the sound wave:",
     "options": [
       "Increase",
@@ -1464,8 +1380,60 @@
     "correct": 1
   },
   {
+    "id": "phy-p-q080",
+    "lectureId": "phy-p-2",
+    "text": "When a wave travels through a medium, its intensity decreases with distance because of:",
+    "options": [
+      "Absorption and scattering",
+      "Reflection only",
+      "An increase in frequency",
+      "Refraction only"
+    ],
+    "correct": 0,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q081",
+    "lectureId": "phy-p-2",
+    "text": "Absorption and scattering convert part of the wave energy into other forms, such as:",
+    "options": [
+      "Light",
+      "Electricity",
+      "Heat",
+      "Magnetism"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q082",
+    "lectureId": "phy-p-2",
+    "text": "For a spreading wave, the intensity decreases with distance because energy is:",
+    "options": [
+      "Concentrated in a smaller area",
+      "Distributed over a larger area",
+      "Reflected back to the source",
+      "Converted into X-rays"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q083",
+    "lectureId": "phy-p-2",
+    "text": "As a wave travels through a medium, its intensity with distance:",
+    "options": [
+      "Increases",
+      "Remains constant",
+      "Decreases",
+      "Becomes double"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
     "id": "phy-p-q026",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "In the law of absorption, the symbol α (alpha) represents the:",
     "options": [
       "Doppler angle",
@@ -1477,7 +1445,7 @@
   },
   {
     "id": "phy-p-q027",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiment 1: The absorption coefficient α has a fixed value under which experimental conditions?",
     "options": [
       "f = 40 kHz, T = 20 °C, relative humidity 50%",
@@ -1489,7 +1457,7 @@
   },
   {
     "id": "phy-p-q028",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-2",
     "text": "Experiment 1: The shape of the ultrasonic waves in this experiment is:",
     "options": [
       "Spherical waves",
@@ -1500,20 +1468,60 @@
     "correct": 0
   },
   {
-    "id": "phy-p-q029",
-    "lectureId": "phy-p",
-    "text": "Which statement best describes the relationship between frequency and wavelength in ultrasonic waves?",
+    "id": "phy-p-q084",
+    "lectureId": "phy-p-2",
+    "text": "Which frequencies penetrate deeper but provide lower image resolution (inferior image quality)?",
     "options": [
-      "They are directly proportional",
-      "They are inversely proportional",
-      "They are independent of each other",
-      "They are exponentially related"
+      "Higher frequencies",
+      "Lower frequencies",
+      "Both give the same result",
+      "None of them"
     ],
-    "correct": 1
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q085",
+    "lectureId": "phy-p-2",
+    "text": "Which frequencies give better resolution but lower penetration?",
+    "options": [
+      "Lower frequencies",
+      "Higher frequencies",
+      "Both give the same result",
+      "None of them"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q086",
+    "lectureId": "phy-p-2",
+    "text": "Which of the following is an advantage of ultrasound in medical diagnosis?",
+    "options": [
+      "It is invasive and uses ionizing radiation",
+      "It needs contrast in every exam",
+      "It is non-invasive with no ionizing radiation",
+      "It gives only delayed static images"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q087",
+    "lectureId": "phy-p-2",
+    "text": "Which imaging technique provides images of the internal organs and the fetus in real time?",
+    "options": [
+      "X-ray films",
+      "Ultrasound",
+      "MRI",
+      "Nuclear medicine scan"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
   },
   {
     "id": "phy-p-q030",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: What is the aim of this experiment?",
     "options": [
       "To confirm the law of absorption of ultrasound in air",
@@ -1525,7 +1533,7 @@
   },
   {
     "id": "phy-p-q031",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: The ultrasonic wave is subjected to surface reflection from a:",
     "options": [
       "Glass prism",
@@ -1537,7 +1545,7 @@
   },
   {
     "id": "phy-p-q032",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "The reflected wave superimposes on the incident wave, coincident in ___, to form a standing wave.",
     "options": [
       "Speed and direction",
@@ -1548,20 +1556,20 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q033",
-    "lectureId": "phy-p",
+    "id": "phy-p-q088",
+    "lectureId": "phy-p-3",
     "text": "In ideal reflection, the incident and reflected waves have the same:",
     "options": [
       "Frequency and amplitude",
-      "Frequency and direction",
-      "Amplitude and direction",
-      "Intensity and direction"
+      "Color and shape",
+      "Temperature and pressure",
+      "Mass and density"
     ],
     "correct": 0
   },
   {
     "id": "phy-p-q034",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: In ideal reflection, the wave is reflected from the screen:",
     "options": [
       "With loss of half its energy",
@@ -1572,20 +1580,8 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q035",
-    "lectureId": "phy-p",
-    "text": "Superposition of the incident pressure wave P1 and the reflected pressure wave P2 forms a standing wave, where:",
-    "options": [
-      "P = P1 − P2",
-      "P = P1 × P2",
-      "P = P1 + P2",
-      "P = P1 / P2"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-p-q036",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: The intensity is measured by a:",
     "options": [
       "Fixed ultrasonic transmitter",
@@ -1597,7 +1593,7 @@
   },
   {
     "id": "phy-p-q037",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: The function of the receiver is to:",
     "options": [
       "Send ultrasonic waves toward the screen",
@@ -1609,7 +1605,7 @@
   },
   {
     "id": "phy-p-q038",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: The receiver is moved towards the transmitter in steps of:",
     "options": [
       "0.2 mm",
@@ -1620,20 +1616,8 @@
     "correct": 0
   },
   {
-    "id": "phy-p-q039",
-    "lectureId": "phy-p",
-    "text": "Experiment 2: The distance between the transmitter and the reflector screen (and between the receiver and the screen) is:",
-    "options": [
-      "5–10 cm (2 cm)",
-      "15–20 cm (10 cm)",
-      "25–30 cm (5 cm)",
-      "40–50 cm (25 cm)"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-p-q040",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: What is the frequency used in this experiment?",
     "options": [
       "20 kHz",
@@ -1644,32 +1628,83 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q041",
-    "lectureId": "phy-p",
+    "id": "phy-p-q089",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: What is the speed of sound in air at 20 °C?",
     "options": [
-      "330 m/s",
+      "34 m/s",
       "343.4 m/s",
-      "1480 m/s",
-      "1540 m/s"
+      "3,400 m/s",
+      "34,000 m/s"
     ],
     "correct": 1
   },
   {
-    "id": "phy-p-q042",
-    "lectureId": "phy-p",
+    "id": "phy-p-q090",
+    "lectureId": "phy-p-3",
     "text": "The relationship between speed, frequency and wavelength is:",
     "options": [
-      "v = f / λ",
-      "v = f × λ",
-      "v = λ / f",
-      "v = f + λ"
+      "c = f + λ",
+      "c = f × λ",
+      "c = f − λ",
+      "c = λ − f"
     ],
     "correct": 1
+  },
+  {
+    "id": "phy-p-q091",
+    "lectureId": "phy-p-3",
+    "text": "The wavelength of ultrasonic waves can be calculated as:",
+    "options": [
+      "λ = c / f (or λ = 2Δx)",
+      "λ = c + f",
+      "λ = c − f",
+      "λ = f − c"
+    ],
+    "correct": 0,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q092",
+    "lectureId": "phy-p-3",
+    "text": "The frequency of ultrasonic waves can be calculated as:",
+    "options": [
+      "f = c + λ",
+      "f = c − λ",
+      "f = c / λ",
+      "f = λ − c"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q029",
+    "lectureId": "phy-p-3",
+    "text": "Which statement best describes the relationship between frequency and wavelength in ultrasonic waves?",
+    "options": [
+      "They are directly proportional",
+      "They are inversely proportional",
+      "They are independent of each other",
+      "They are exponentially related"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q093",
+    "lectureId": "phy-p-3",
+    "text": "Calculate the ultrasonic wavelength in water if the frequency is 10 MHz (c = 1500 m/s):",
+    "options": [
+      "15 m",
+      "0.15 mm",
+      "1.5 km",
+      "150 m"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
   },
   {
     "id": "phy-p-q043",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: The distance between neighbouring pressure is:",
     "options": [
       "λ/4",
@@ -1680,20 +1715,8 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q044",
-    "lectureId": "phy-p",
-    "text": "Experiment 2: The important law for calculating the wavelength is:",
-    "options": [
-      "λ = Δx / 2",
-      "λ = 2Δx",
-      "λ = Δx",
-      "λ = 4Δx"
-    ],
-    "correct": 1
-  },
-  {
     "id": "phy-p-q045",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "At the maxima, the pressure amplitude of the standing wave is ___ that of a single wave.",
     "options": [
       "Half",
@@ -1704,44 +1727,32 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q046",
-    "lectureId": "phy-p",
+    "id": "phy-p-q094",
+    "lectureId": "phy-p-3",
     "text": "In a standing wave, antinodes are the positions of:",
     "options": [
-      "Minimum amplitude due to destructive interference",
-      "Maximum amplitude due to constructive interference",
-      "Zero amplitude due to constructive interference",
-      "Maximum amplitude due to destructive interference"
+      "Zero amplitude",
+      "Maximum amplitude (constructive interference)",
+      "Half amplitude",
+      "Negative amplitude"
     ],
     "correct": 1
   },
   {
-    "id": "phy-p-q047",
-    "lectureId": "phy-p",
+    "id": "phy-p-q095",
+    "lectureId": "phy-p-3",
     "text": "Experiment 2: On the digital multimeter, the position of an antinode is indicated by the:",
     "options": [
       "Lowest voltage reading",
       "Highest voltage reading",
       "Zero current reading",
-      "Constant resistance reading"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-p-q048",
-    "lectureId": "phy-p",
-    "text": "What is the length of the optical profile-bench used in Experiment 1 and Experiment 2, respectively?",
-    "options": [
-      "60 cm and 150 cm",
-      "150 cm and 60 cm",
-      "100 cm and 30 cm",
-      "150 cm and 150 cm"
+      "Constant reading"
     ],
     "correct": 1
   },
   {
     "id": "phy-p-q049",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-3",
     "text": "What is the main difference between longitudinal and transverse waves?",
     "options": [
       "In longitudinal waves, particles vibrate perpendicular to the direction of propagation",
@@ -1752,45 +1763,60 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q050",
-    "lectureId": "phy-p",
-    "text": "What is the Doppler effect?",
+    "id": "phy-p-q096",
+    "lectureId": "phy-p-3",
+    "text": "What are the main components of a longitudinal wave?",
     "options": [
-      "A change in wave amplitude when an observer moves",
-      "A change in wave frequency relative to an observer's motion",
-      "A change in wave speed in different mediums",
-      "A change in wave direction due to reflection"
+      "Nodes and antinodes",
+      "Compression and rarefaction",
+      "Frequency and wavelength",
+      "Crests and troughs"
     ],
     "correct": 1
   },
   {
-    "id": "phy-p-q051",
-    "lectureId": "phy-p",
-    "text": "Which medical application best demonstrates the use of the Doppler effect?",
+    "id": "phy-p-q097",
+    "lectureId": "phy-p-3",
+    "text": "In transverse waves, the particles oscillate perpendicular to the direction of propagation, forming:",
     "options": [
-      "X-ray imaging of broken bones",
-      "MRI scanning of the brain",
-      "Monitoring fetal heartbeat using ultrasound",
-      "CT scanning of internal organs"
+      "Compressions and rarefactions",
+      "Nodes only",
+      "Crests and troughs",
+      "Echoes"
     ],
-    "correct": 2
+    "correct": 2,
+    "tag": "مناقشة"
   },
   {
-    "id": "phy-p-q052",
-    "lectureId": "phy-p",
-    "text": "What is a key limitation of the Doppler Effect?",
+    "id": "phy-p-q098",
+    "lectureId": "phy-p-3",
+    "text": "Which of the following is an example of transverse waves?",
     "options": [
-      "It only works when velocities are much less than the speed of sound",
-      "It only works when velocities are more than the velocity of sound",
-      "It only works when velocities are equal to the velocity of sound",
-      "It only functions at high temperatures"
+      "Sound waves",
+      "Ultrasonic waves",
+      "Light waves",
+      "Waves in air"
     ],
-    "correct": 0
+    "correct": 2,
+    "tag": "مناقشة"
   },
   {
-    "id": "phy-p-q053",
-    "lectureId": "phy-p",
-    "text": "The reason for the Doppler effect is that when the source moves towards the observer, each wave crest is emitted from a position:",
+    "id": "phy-p-q099",
+    "lectureId": "phy-p-4",
+    "text": "What is the Doppler effect in physics?",
+    "options": [
+      "A change in the speed of sound in different media",
+      "The bending of a wave at an interface",
+      "The apparent change in frequency observed by someone moving relative to the source",
+      "The loss of wave energy with distance"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q100",
+    "lectureId": "phy-p-4",
+    "text": "The reason for the Doppler effect is when the source moves towards the observer, each wave crest is emitted from a position:",
     "options": [
       "Farther from the observer",
       "Closer to the observer",
@@ -1800,8 +1826,137 @@
     "correct": 1
   },
   {
+    "id": "phy-p-q101",
+    "lectureId": "phy-p-4",
+    "text": "In Doppler effect, observed frequency ___ when the source and observer move toward each other and ___ when they move apart:",
+    "options": [
+      "Decreases, increases",
+      "Increases, decreases",
+      "Increases, increases",
+      "Remains constant in both cases"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q102",
+    "lectureId": "phy-p-4",
+    "text": "Doppler ultrasound is used medically to measure the:",
+    "options": [
+      "Density of bones",
+      "Size of the kidneys",
+      "Direction and speed of blood flow",
+      "Temperature of tissues"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q103",
+    "lectureId": "phy-p-4",
+    "text": "Doppler ultrasound measures blood flow by analyzing the ___ of the reflected ultrasonic waves.",
+    "options": [
+      "Frequency shifts",
+      "Colors",
+      "Temperature",
+      "Polarization"
+    ],
+    "correct": 0,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q104",
+    "lectureId": "phy-p-4",
+    "text": "Where is the Doppler effect used medically?",
+    "options": [
+      "Bone densitometry, mammography and dental imaging",
+      "EEG, lung function tests and skin testing",
+      "Vascular imaging, cardiology (echocardiography) and obstetrics",
+      "CT, MRI and X-ray radiography"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q105",
+    "lectureId": "phy-p-4",
+    "text": "Doppler effect is used to examine motions and moving structures by two methods:",
+    "options": [
+      "A-mode and B-mode",
+      "CW (continuous wave) and PW (pulsed wave)",
+      "Transmission and reflection modes",
+      "Plane-wave and spherical-wave"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q106",
+    "lectureId": "phy-p-4",
+    "text": "What are the limitations of the Doppler effect?",
+    "options": [
+      "Angle dependence, aliasing, attenuation and clutter, and operator errors",
+      "High resolution, deep penetration and low cost",
+      "Ionizing radiation, contrast reactions and heating",
+      "Magnetic interference, noise and claustrophobia"
+    ],
+    "correct": 0,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q107",
+    "lectureId": "phy-p-4",
+    "text": "As a limitation related to the insonation angle, Doppler velocity measurements become inaccurate at:",
+    "options": [
+      "Small angles (near 0°)",
+      "Large angles (at 90°, when cos θ ≈ 0)",
+      "All angles equally",
+      "No angle at all"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q108",
+    "lectureId": "phy-p-4",
+    "text": "In Doppler ultrasound, aliasing is caused by ___ and results in ___:",
+    "options": [
+      "Low velocities and high PRF; better image resolution",
+      "High velocities and low PRF; incorrect direction or speed readings",
+      "Too much coupling gel; deeper penetration",
+      "A small transducer; lower radiation dose"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q109",
+    "lectureId": "phy-p-4",
+    "text": "In Doppler ultrasound, attenuation and clutter are caused by:",
+    "options": [
+      "Air in the room",
+      "Superficial skin layers",
+      "Deep tissues or calcified walls",
+      "A thin layer of gel"
+    ],
+    "correct": 2,
+    "tag": "مناقشة"
+  },
+  {
+    "id": "phy-p-q110",
+    "lectureId": "phy-p-4",
+    "text": "Operator and vessel-geometry errors in Doppler ultrasound can arise from:",
+    "options": [
+      "Using too much coupling gel",
+      "Poor beam alignment and overlapping vessels",
+      "A very high room temperature",
+      "Patient fasting before the scan"
+    ],
+    "correct": 1,
+    "tag": "مناقشة"
+  },
+  {
     "id": "phy-p-q054",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "Experiment 3: What is the aim of this experiment?",
     "options": [
       "To determine the wavelength of ultrasound in air",
@@ -1812,44 +1967,44 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q055",
-    "lectureId": "phy-p",
+    "id": "phy-p-q111",
+    "lectureId": "phy-p-4",
     "text": "Experiment 3: What is the frequency of the ultrasonic probe used?",
     "options": [
       "40 kHz",
-      "1 MHz",
+      "7 MHz",
       "2 MHz",
       "18 MHz"
     ],
     "correct": 2
   },
   {
-    "id": "phy-p-q056",
-    "lectureId": "phy-p",
-    "text": "Experiment 3: At the centrifugal pump, the three flow velocities are set at:",
+    "id": "phy-p-q065",
+    "lectureId": "phy-p-4",
+    "text": "In the Doppler angle equation, αp represents the:",
     "options": [
-      "5%, 10%, 15%",
-      "30%, 50%, 70%",
-      "80%, 90%, 100%",
-      "1%, 2%, 3%"
+      "Angle of incidence",
+      "Absorption coefficient",
+      "Flow velocity",
+      "Sound frequency"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "phy-p-q112",
+    "lectureId": "phy-p-4",
+    "text": "In Doppler, the sound velocities in the prism (CP) and in the liquid (CL) are:",
+    "options": [
+      "CP = 343 m/s, CL = 343 m/s",
+      "CP = 2670 m/s, CL = 1800 m/s",
+      "CP = 20 m/s, CL = 10 m/s",
+      "CP = 1 m/s, CL = 2 m/s"
     ],
     "correct": 1
   },
   {
-    "id": "phy-p-q057",
-    "lectureId": "phy-p",
-    "text": "Experiment 3: For each flow velocity, the frequency shift is measured at which angles (αp)?",
-    "options": [
-      "0°, 90°, 180°",
-      "120°, 150°, 170°",
-      "15°, 30°, 60°",
-      "1°, 2°, 3°"
-    ],
-    "correct": 2
-  },
-  {
     "id": "phy-p-q058",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "Which of the following is true about gauging the capacity in litres?",
     "options": [
       "It measures the time needed to fill a vessel of known volume",
@@ -1861,7 +2016,7 @@
   },
   {
     "id": "phy-p-q059",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "Floats and rotary-vane flow meters depend on ___, so they must be recalibrated for every new liquid.",
     "options": [
       "Temperature",
@@ -1873,7 +2028,7 @@
   },
   {
     "id": "phy-p-q060",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "Rotary-vane flow meters are used with:",
     "options": [
       "Liquids only",
@@ -1885,7 +2040,7 @@
   },
   {
     "id": "phy-p-q061",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "Which type of flow meter is the most widely used?",
     "options": [
       "Floats",
@@ -1897,7 +2052,7 @@
   },
   {
     "id": "phy-p-q062",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-4",
     "text": "The Doppler method measures the frequency shift when the sound wave is:",
     "options": [
       "Passed through a vacuum",
@@ -1908,68 +2063,8 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q063",
-    "lectureId": "phy-p",
-    "text": "In medical diagnosis, the Doppler effect is used to examine motions and moving structures by two methods:",
-    "options": [
-      "A-mode and B-mode",
-      "CW (continuous wave) and PW (pulsed wave)",
-      "Transmission and reflection modes",
-      "Plane-wave and spherical-wave"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-p-q064",
-    "lectureId": "phy-p",
-    "text": "Which technique detects blood flow in arteries and veins, qualitatively and quantitatively, in a non-invasive manner?",
-    "options": [
-      "X-ray radiography",
-      "Bone densitometry",
-      "Doppler sonography",
-      "Fluoroscopy"
-    ],
-    "correct": 2
-  },
-  {
-    "id": "phy-p-q065",
-    "lectureId": "phy-p",
-    "text": "In the Doppler angle equation, αp represents the:",
-    "options": [
-      "Angle of incidence",
-      "Absorption coefficient",
-      "Flow velocity",
-      "Sound frequency"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q066",
-    "lectureId": "phy-p",
-    "text": "In the Doppler angle equation, the sound velocities in the prism (CP) and in the liquid (CL) are, respectively:",
-    "options": [
-      "343 m/s and 343 m/s",
-      "2670 m/s and 1800 m/s",
-      "1540 m/s and 330 m/s",
-      "40 m/s and 18 m/s"
-    ],
-    "correct": 1
-  },
-  {
-    "id": "phy-p-q074",
-    "lectureId": "phy-p",
-    "text": "Experiment 3: When gauging the capacity in litres, the flow rate (Q) is obtained from:",
-    "options": [
-      "Q = Volume × Time",
-      "Q = Volume / Time",
-      "Q = Time / Volume",
-      "Q = Volume + Time"
-    ],
-    "correct": 1
-  },
-  {
     "id": "phy-p-q067",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-5",
     "text": "Experiment 4: What is the aim of this experiment?",
     "options": [
       "To determine the wavelength of ultrasound in air",
@@ -1980,33 +2075,33 @@
     "correct": 1
   },
   {
-    "id": "phy-p-q068",
-    "lectureId": "phy-p",
-    "text": "Experiment 4: In the Helmholtz arrangement, a uniform magnetic field is produced by two coils whose:",
+    "id": "phy-p-q113",
+    "lectureId": "phy-p-5",
+    "text": "Experiment 4: The experiment also aims to determine the torque in a uniform magnetic field as a function of:",
     "options": [
-      "Radius equals the distance between them",
-      "Radius is double the distance between them",
-      "Distance is double their diameter",
-      "Radius is half the distance between them"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q069",
-    "lectureId": "phy-p",
-    "text": "Experiment 4: Which torsion dynamometer is used in this experiment?",
-    "options": [
-      "5 N",
-      "50 N",
-      "0.01 N",
-      "500 N"
+      "Temperature, pressure and humidity",
+      "Sound velocity, frequency and wavelength",
+      "Magnetic field, magnetic moment and angle between field and moment",
+      "Flow velocity, angle and viscosity"
     ],
     "correct": 2
   },
   {
-    "id": "phy-p-q070",
-    "lectureId": "phy-p",
-    "text": "Which equation represents the torque on a magnetic moment in a magnetic field?",
+    "id": "phy-p-q114",
+    "lectureId": "phy-p-5",
+    "text": "Experiment 4: Which apparatus is used in this experiment?",
+    "options": [
+      "Ultrasonic transmitter, receiver and metal screen",
+      "Helmholtz coils, conductors, torsion dynamometer (0.01 N), power supplies and digital multimeter",
+      "Centrifugal pump, Doppler prism and flow meter",
+      "Optical profile-bench and ultrasonic receiver only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "phy-p-q115",
+    "lectureId": "phy-p-5",
+    "text": "Which equation represents the torque on a magnetic moment in a magnetic field (as stated in the lecture text)?",
     "options": [
       "T = m / B",
       "T = m + B",
@@ -2016,32 +2111,20 @@
     "correct": 2
   },
   {
-    "id": "phy-p-q071",
-    "lectureId": "phy-p",
-    "text": "The magnetic moment of the conductor loop (ring) is given by:",
-    "options": [
-      "m = I · n · A",
-      "m = I / (n · A)",
-      "m = I + n + A",
-      "m = n / (I · A)"
-    ],
-    "correct": 0
-  },
-  {
-    "id": "phy-p-q072",
-    "lectureId": "phy-p",
+    "id": "phy-p-q116",
+    "lectureId": "phy-p-5",
     "text": "Experiment 4: For a conductor loop of any shape, the magnetic moment is defined as:",
     "options": [
-      "m⃗ = (I/2) ∮ r⃗ · dr⃗",
+      "m⃗ = I + A",
       "m⃗ = (I/2) ∮ r⃗ × dr⃗ = I ∮ dA⃗",
-      "m⃗ = 2I ∮ r⃗ × dr⃗",
-      "m⃗ = (1/2I) ∮ r⃗ × dr⃗"
+      "m⃗ = I − A",
+      "m⃗ = A / I"
     ],
     "correct": 1
   },
   {
     "id": "phy-p-q073",
-    "lectureId": "phy-p",
+    "lectureId": "phy-p-5",
     "text": "Experiment 4: During continuous operation, the current in the Helmholtz coils should not exceed:",
     "options": [
       "1 A",

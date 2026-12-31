@@ -96,9 +96,10 @@
     const groups = [];
     c.lectures.forEach((l, i) => {
       let g = groups[groups.length - 1];
-      if (!g || g.name !== l.section) groups.push((g = { name: l.section, cards: [] }));
-      g.cards.push(card(l, i));
+      if (!g || g.name !== l.section) groups.push((g = { name: l.section, ids: [], cards: [] }));
+      g.ids.push(l.id); g.cards.push(card(l, i));
     });
+    if (QDU.Sections && groups.length > 1) return QDU.Sections.page(strip, groups);
     return strip + (QDU.Preview ? QDU.Preview.panel() : '') + groups.map((g) => `${g.name ? `<div class="section-head"><h2>📚 ${esc(g.name)}</h2></div>` : ''}<div class="lecture-grid">${g.cards.join('')}</div>`).join('');
   }
 
@@ -131,8 +132,9 @@
     const r = (App.route = parse()), view = $('#view');
     $('#app').dataset.page = r.name;
     renderNav(r);
-    if (r.name === 'quiz') { if (!QDU.Quiz.view(r.id)) { App.go('#/'); } return; }
-    if (r.name === 'results') { if (!QDU.Quiz.results(r.id)) { App.go('#/history'); } return; }
+    if (r.name === 'quiz') { if (!QDU.Quiz.view(r.id)) { App.go('#/'); } else if (QDU.Sections) QDU.Sections.seen(QDU.Quiz.active().lectureId); return; }
+    if (r.name === 'results') { if (!QDU.Quiz.results(r.id)) { App.go('#/history'); } else if (QDU.Sections) QDU.Sections.seen((App.state.attempts.find((x) => x.id === r.id) || {}).lectureId); return; }
+    if (QDU.Sections && r.name !== 'home') QDU.Sections.seen(null);
     view.innerHTML = r.name === 'home' ? homePage() : QDU.Pages.render(r.name); // pages: js/pages.js
     window.scrollTo(0, 0);
   };
