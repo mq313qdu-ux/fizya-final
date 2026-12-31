@@ -77,11 +77,8 @@ const names = [...new Set(L.map((l) => l.section))], ids = names.map((n) => L.fi
     assert.ok(p.w.location.hash.startsWith('#/results/'), p.w.location.hash); await to(p, '#/'); assert.strictEqual(p.w.location.hash, '#/s/2'); await to(p, '#/');
     assert.ok(p.$$('.sec-prog')[1].textContent.includes(`حليت ${n} من ${count(ids[1])}`)); assert.ok(p.$$('.sec-prog')[0].textContent.includes('حليت 0 من')); assert.deepStrictEqual(p.w.__errors, []);
   });
-  await t('questions of the discussion part carry their tag, others do not', async () => {
-    const p = await open('#/s/2', null, null, 'production'), i = Q.findIndex((q) => q.tag), q = Q[i], pos = Q.filter((x) => x.lectureId === q.lectureId).indexOf(q);
-    p.click(p.$(`.lecture-card[data-id="${q.lectureId}"]`)); await sleep(30); assert.ok(!p.$('.q-tag'));
-    for (let k = 0; k < pos; k++) { p.click(p.$$('.option-btn')[0]); await sleep(750); p.act('qNext'); await sleep(20); }
-    assert.strictEqual(p.$('.q-tag').textContent, q.tag); assert.ok(!p.$('.q-text').textContent.includes(q.tag)); assert.deepStrictEqual(p.w.__errors, []);
+  await t('the word for the discussion part (a note of the author) appears nowhere', async () => {
+    for (const f of ['data/questions.json', 'data/enrichment.json', 'data/lectures.json', 'js/quiz.js']) assert.ok(!fs.readFileSync(path.join(ROOT, f), 'utf8').includes('مناقشة'), f); assert.ok(Q.every((q) => !('tag' in q)));
   });
   console.log(pass + ' passed');
 })();

@@ -1389,8 +1389,7 @@
       "An increase in frequency",
       "Refraction only"
     ],
-    "correct": 0,
-    "tag": "مناقشة"
+    "correct": 0
   },
   {
     "id": "phy-p-q081",
@@ -1402,8 +1401,7 @@
       "Heat",
       "Magnetism"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q082",
@@ -1415,8 +1413,7 @@
       "Reflected back to the source",
       "Converted into X-rays"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q083",
@@ -1428,8 +1425,7 @@
       "Decreases",
       "Becomes double"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q026",
@@ -1477,8 +1473,7 @@
       "Both give the same result",
       "None of them"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q085",
@@ -1490,8 +1485,7 @@
       "Both give the same result",
       "None of them"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q086",
@@ -1503,8 +1497,7 @@
       "It is non-invasive with no ionizing radiation",
       "It gives only delayed static images"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q087",
@@ -1516,8 +1509,7 @@
       "MRI",
       "Nuclear medicine scan"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q030",
@@ -1661,8 +1653,7 @@
       "λ = c − f",
       "λ = f − c"
     ],
-    "correct": 0,
-    "tag": "مناقشة"
+    "correct": 0
   },
   {
     "id": "phy-p-q092",
@@ -1674,8 +1665,7 @@
       "f = c / λ",
       "f = λ − c"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q029",
@@ -1699,8 +1689,7 @@
       "1.5 km",
       "150 m"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q043",
@@ -1784,8 +1773,7 @@
       "Crests and troughs",
       "Echoes"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q098",
@@ -1797,8 +1785,7 @@
       "Light waves",
       "Waves in air"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q099",
@@ -1810,8 +1797,7 @@
       "The apparent change in frequency observed by someone moving relative to the source",
       "The loss of wave energy with distance"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q100",
@@ -1835,8 +1821,7 @@
       "Increases, increases",
       "Remains constant in both cases"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q102",
@@ -1848,8 +1833,7 @@
       "Direction and speed of blood flow",
       "Temperature of tissues"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q103",
@@ -1861,8 +1845,7 @@
       "Temperature",
       "Polarization"
     ],
-    "correct": 0,
-    "tag": "مناقشة"
+    "correct": 0
   },
   {
     "id": "phy-p-q104",
@@ -1874,8 +1857,7 @@
       "Vascular imaging, cardiology (echocardiography) and obstetrics",
       "CT, MRI and X-ray radiography"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q105",
@@ -1899,8 +1881,7 @@
       "Ionizing radiation, contrast reactions and heating",
       "Magnetic interference, noise and claustrophobia"
     ],
-    "correct": 0,
-    "tag": "مناقشة"
+    "correct": 0
   },
   {
     "id": "phy-p-q107",
@@ -1912,8 +1893,7 @@
       "All angles equally",
       "No angle at all"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q108",
@@ -1925,8 +1905,7 @@
       "Too much coupling gel; deeper penetration",
       "A small transducer; lower radiation dose"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q109",
@@ -1938,8 +1917,7 @@
       "Deep tissues or calcified walls",
       "A thin layer of gel"
     ],
-    "correct": 2,
-    "tag": "مناقشة"
+    "correct": 2
   },
   {
     "id": "phy-p-q110",
@@ -1951,8 +1929,7 @@
       "A very high room temperature",
       "Patient fasting before the scan"
     ],
-    "correct": 1,
-    "tag": "مناقشة"
+    "correct": 1
   },
   {
     "id": "phy-p-q054",
